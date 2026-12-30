@@ -2,7 +2,7 @@
 
 Generated 2026-12-30. Nothing here is approved for install/use without review. Heuristic flags are triage, not a malice verdict (see SECURITY-REPORT.md).
 
-## 1. Owned skills flagged Review-High (319 of 5,879)
+## 1. Owned skills flagged Review-High (319 of 5,894; scan was over Phase-1 5,879)
 
 Rule: obfuscation markers, or credential+network+script combination (see CLASSIFIER.md). Review before relying on these; do not run their scripts automatically.
 
@@ -386,3 +386,12 @@ All Security Grade = NOT RATED, registry-verified = 0 in sample, stars are regis
 | 229 | Taste Skill | J - UI Design / Figma / UX | 122051 | https://www.skillsdirectory.com/skills/leonxlnx-taste-skill | https://github.com/Leonxlnx/taste-skill |
 
 Full candidate list: DISCOVERY-BATCH-1.csv (2,971 new candidates).
+
+## 3. Batch-2 candidate queues (current, 2026-12-30)
+
+From `GRADE-CHECK-TOP100.csv` verdicts — none approved for install without the stated step:
+
+- **Manual-inspection-first: 29** — inspect source files/scripts before any install decision.
+- **UNVERIFIED: 29** — 25 hit skillsdirectory rate-limiting, 4 showed no grade; slow sequential re-fetch required, grades never invented.
+- **Hold: 16** and **do-not-install-by-default: 10** — stay out unless re-reviewed.
+- Installed and closed: 15 Grade-A (Batch 2); Kanban Codex Lane removed upstream, closed with no substitute.
