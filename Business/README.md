@@ -2,8 +2,7 @@
 
 **298** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Business` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Business` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -39,3 +38,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **agency-engineering-database-reliability-engineer** (`custom-skills/agency-engineering-database-reliability-engineer`) — Use when a specialist engineering role is needed: Expert database reliability engineer (DBRE) — high availabi…
 - **agency-engineering-embedded-firmware-engineer** (`custom-skills/agency-engineering-embedded-firmware-engineer`) — Use when a specialist engineering role is needed: Specialist in bare-metal and RTOS firmware - ESP32/ESP-IDF,…
 - **agency-engineering-finops-engineer** (`custom-skills/agency-engineering-finops-engineer`) — Use when a specialist engineering role is needed: Expert cloud cost engineer for AWS/GCP/Azure — cost allocat…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **298** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline L, first-seen search group): 190 deduped, 162 not owned, 0 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
