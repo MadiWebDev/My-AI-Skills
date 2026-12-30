@@ -13,7 +13,7 @@ Phase 1, 2026-12-30. No downloaded/third-party script was executed during this b
 | F | Reject (installer refuses) |
 | NOT RATED | No verified grade — audit independently; installer requires extra confirmation |
 
-Current state: **every skill in this library is NOT RATED.** The public registry API carries no security grade, and the graded v1 API needs an API key (no sign-up was made). Grades will only be recorded when actually read on a public skill page or verified from source — never invented. Registry `verified` flag: 0 of 4,065 Batch 1 candidates.
+Current state: **5,879 Phase-1 skills are NOT RATED; 15 Batch-2 installs are Grade A (100/100).** The public registry API carries no security grade, and the graded v1 API needs an API key (no sign-up was made). Grades will only be recorded when actually read on a public skill page or verified from source — never invented. Registry `verified` flag: 0 of 4,065 Batch 1 candidates.
 
 ## Heuristic scan of owned skills (5,879) — triage, not a verdict
 
@@ -30,9 +30,15 @@ Method: file-extension scan + SKILL.md text patterns, documented in `CLASSIFIER.
 
 Review-High is a review queue, not a finding of malice. Quarantine rule: Review-High skills stay installed where they are (no bodies moved in Phase 1) but must not be relied on, and their scripts must not run, until manually reviewed. See `Quarantined/README.md`.
 
+## Batch 2 grade-check summary (2026-12-30)
+
+Top 100 new candidates grade-checked on public skillsdirectory pages: **A 67 · B 3 · C 1 · D 0 · F 0 · UNVERIFIED 29** (25 rate-limited, 4 no grade shown — no grades invented). Verdicts: approve 16, manual-inspection-first 29, hold 16, do-not-install-by-default 10, unverified-hold 29. Detail: `GRADE-CHECK-TOP100.md` / `.csv`.
+
+Installed: **15 of 16 approved** (Kanban Codex Lane removed upstream, not installed), text-only, 7 script/config files excluded, nothing executed, no hooks/MCP/keys. Sources: NousResearch/hermes-official-plugins (MIT), JuliusBrussee/caveman (Apache-2.0), nexu-io/open-design (Apache-2.0). Owned total 5,879 → **5,894**.
+
 ## Discovery candidates
 
-All 2,971 new candidates: NOT RATED, registry-unverified, install commands labelled `[UNVERIFIED]`. None downloaded, none approved. Batch 2 must grade-check top candidates on public pages/source repos (owner, last update, license, scripts, network/credential behaviour, prompt-injection and exfiltration risks) before any install approval.
+Remaining candidates stay NOT RATED until grade-checked; 29 UNVERIFIED need a slow re-fetch, 29 need manual inspection before any install.
 
 ## Standing rules
 
