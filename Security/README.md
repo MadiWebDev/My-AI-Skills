@@ -2,8 +2,7 @@
 
 **194** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Security` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Security` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -39,3 +38,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **bb-methodology** (`custom-skills/bb-methodology`) — Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what t…
 - **bug-bounty** (`custom-skills/bug-bounty`) — Complete bug bounty workflow
 - **bumblebee** (`custom-skills/bumblebee`) — Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extens…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **194** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline M, first-seen search group): 190 deduped, 168 not owned, 0 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
