@@ -2,8 +2,7 @@
 
 **73** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Databases` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Databases` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -39,3 +38,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **frontend-query-mutation** (`custom-skills/frontend-query-mutation`) — Guide for implementing Langflow frontend query and mutation patterns with Axios and TanStack React Query v5.…
 - **gcp-cloud-sql** (`custom-skills/gcp-cloud-sql`) — Provision Cloud SQL databases. Configure high availability, backups, and security. Use when deploying managed…
 - **joinguard** (`custom-skills/joinguard`) — Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend question…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **73** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline E, first-seen search group): 265 deduped, 216 not owned, 0 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
