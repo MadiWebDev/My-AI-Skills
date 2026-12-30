@@ -2,8 +2,7 @@
 
 **273** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `DevOps` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `DevOps` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -40,3 +39,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **aws-penetration-testing** (`custom-skills/aws-penetration-testing`) — Provide comprehensive techniques for penetration testing AWS cloud environments. Covers IAM enumeration, priv…
 - **aws-rds** (`custom-skills/aws-rds`) — Provision and manage RDS databases. Configure backups, replication, and security. Use when deploying managed…
 - **aws-s3** (`custom-skills/aws-s3`) — Configure S3 buckets, policies, and lifecycle rules. Implement versioning, replication, and security. Use whe…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **273** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline D, first-seen search group): 362 deduped, 258 not owned, 2 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
