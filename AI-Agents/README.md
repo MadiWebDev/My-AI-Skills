@@ -1,9 +1,8 @@
 # AI-Agents — owned skills index
 
-**1610** owned (already-installed) skills classified here.
+**1,611** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `AI-Agents` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `AI-Agents` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -43,3 +42,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **adyntel-automation** (`custom-skills/adyntel-automation`) — Automate Adyntel tasks via Rube MCP (Composio). Always search tools first for current schemas.
 - **aero-workflow-automation** (`custom-skills/aero-workflow-automation`) — Automate Aero Workflow tasks via Rube MCP (Composio). Always search tools first for current schemas.
 - **aeroleads-automation** (`custom-skills/aeroleads-automation`) — Automate Aeroleads tasks via Rube MCP (Composio). Always search tools first for current schemas.
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **1,611** of 5,894 total.
+- New Batch-2 Grade-A installs here: `touchdesigner-mcp` (OWN-05880).
+- Discovery candidates (discipline A, first-seen search group): 389 deduped, 242 not owned, 11 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
