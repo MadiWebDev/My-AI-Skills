@@ -2,8 +2,7 @@
 
 **717** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Other` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Other` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -44,3 +43,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **agency-legal-client-intake** (`custom-skills/agency-legal-client-intake`) — Use when a specialist specialized role is needed: Comprehensive legal client intake specialist for qualifying…
 - **agency-marketing-china-ecommerce-operator** (`custom-skills/agency-marketing-china-ecommerce-operator`) — Use when a specialist marketing role is needed: Expert China e-commerce operations specialist covering Taobao…
 - **agency-retail-customer-returns** (`custom-skills/agency-retail-customer-returns`) — Use when a specialist specialized role is needed: Comprehensive retail customer returns specialist for proces…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **717** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline O, first-seen search group): 377 deduped, 346 not owned, 5 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
