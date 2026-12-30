@@ -30,3 +30,9 @@
 - Verdicts: approve 9 (5 core distinct + 4 optional templates, all nexu-io/open-design Apache-2.0), manual-inspection 25, hold 45 (mostly OpenMontage/worldmonitor AGPL-3.0 + CC BY-NC-SA + repo-specific), do-not-install 15 (incl. already-owned stitch-design-taste + security-audit duplicates, yt-dlp route), unverified-hold 6.
 - DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade3.csv kept local (gitignored).
 - Outputs: GRADE-CHECK-101-200.csv/.md, PROPOSED-INSTALL-BATCH-3.md. Nothing installed or pushed.
+
+## 2026-12-30 — Batch 3 install complete (9 installed)
+- User approval: "Install all 9 from open-design" (nexu-io/open-design @aab2390, Apache-2.0, all Grade A 100/100). No security execution-risk check triggered; existing sparse clone reused, files extracted read-only from git objects.
+- Installed 9 text-only: od-code-migration, od-nextjs-export, od-react-export, pptx-html-fidelity-audit, token-map, social-media-dashboard, swiss-user-research-video-template, trading-analysis-dashboard-template, weekly-update.
+- Excluded: 4x open-design.json, token-map example JSON, pptx-html-fidelity-audit scripts/ (2 .py). od-nextjs-export + od-react-export lacked upstream frontmatter; minimal name/description added locally from their own text. No hooks/MCP/keys, nothing executed.
+- Counts: 5,894 -> 5,903 custom skills; diff = exactly the 9 new folders; zero overwrites/collisions; frontmatter parses all 9; skill_search finds od-code-migration, pptx-html-fidelity-audit, token-map.

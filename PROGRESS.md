@@ -41,3 +41,6 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 3 grade-check (2026-12-30)
 - Candidates 101-200 (ranks 292-412) grade-checked sequentially, zero 429s: A 85 / B 9 / UNVERIFIED 6. Proposed install batch = 9 (5 core + 4 optional templates, all open-design), awaiting user approval. AGPL (OpenMontage 31, worldmonitor 4) and CC BY-NC-SA held; stitch-design-taste + security-audit already owned.
+
+## Batch 3 install complete (2026-12-30)
+- 9 installed text-only from open-design after user approval; counts 5,894 -> 5,903, zero overwrites, skill-search verified. Install docs push pending taps.

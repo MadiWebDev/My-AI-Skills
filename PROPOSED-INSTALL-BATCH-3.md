@@ -1,4 +1,4 @@
-# Proposed Install Batch 3 — awaiting user approval (nothing installed)
+# Proposed Install Batch 3 — INSTALLED 9 of 9 (2026-12-30)
 
 Proposed: **9 skills** = 5 core distinct + 4 optional templates. All Grade A 100/100, text/html only, Apache-2.0, no hooks, no keys needed for the skill text itself, all from https://github.com/nexu-io/open-design.
 
@@ -31,4 +31,4 @@ Folder guesses checked against ~/workspace/custom-skills (5,894 folders) on 2026
 
 ## Install method (your rules)
 
-Copy SKILL.md text only (plus text/html reference assets, excluding open-design.json/scripts/hooks) from the original repo into ~/workspace/custom-skills/<folder>/, skip any folder collision, never overwrite, no hooks/MCP/keys/spending, verify count before/after (5,894 -> 5,903 if all 9), test skill search after. Approval needed before any install.
+Copy SKILL.md text only (plus text/html reference assets, excluding open-design.json/scripts/hooks) from the original repo into ~/workspace/custom-skills/<folder>/, skip any folder collision, never overwrite, no hooks/MCP/keys/spending, verify count before/after (5,894 -> 5,903 if all 9), test skill search after. Installed 2026-12-30 after user approval "Install all 9 from open-design": 5,894 -> 5,903, text-only, zero overwrites, skill-search verified. Excluded open-design.json x4, token-map example JSON, pptx scripts/.
