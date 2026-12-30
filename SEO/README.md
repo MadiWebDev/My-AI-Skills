@@ -1,6 +1,6 @@
 # SEO — owned skills index
 
-**167** owned (already-installed) skills classified here.
+**170** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
 Full data: filter `../SKILLS-CATALOG.csv` where Category = `SEO` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
@@ -48,5 +48,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `SEO` (method: `../CL
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **167** of 5,913 total.
+- Owned in this category: **170** of 5,923 total.
 - New Batch-3 Grade-A installs here: none.

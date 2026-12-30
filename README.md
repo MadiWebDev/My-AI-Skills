@@ -4,7 +4,7 @@ Your personal, searchable library of AI agent skills — built 2026-12-30; Phase
 
 ## What this is, in plain words
 
-You own **5,913 skills** installed locally (in `custom-skills/`). This library catalogues every one of them — name, category, description, duplicate status and security flags — so you can search and pick the right skill fast. It also records **2,971 new candidate skills** discovered from [skillsdirectory.com](https://www.skillsdirectory.com/) that you do not own yet, of which candidates 1-300 were grade-checked in Batches 2-4 and 34 Grade-A skills were installed text-only on 2026-12-30.
+You own **5,923 skills** installed locally (in `custom-skills/`). This library catalogues every one of them — name, category, description, duplicate status and security flags — so you can search and pick the right skill fast. It also records **2,971 new candidate skills** discovered from [skillsdirectory.com](https://www.skillsdirectory.com/) that you do not own yet, of which candidates 1-400 were grade-checked in Batches 2-5 and 44 Grade-A skills were installed text-only.
 
 It does **not** copy the directory's 891,607 listings. Most of those are duplicates/forks of the same skills, and copying skill bodies wholesale would be a license and security problem. Instead: this repo holds the catalog, category indexes, installer and reports; a skill's actual files are installed on demand from its original repository, only after you confirm.
 
@@ -12,7 +12,7 @@ It does **not** copy the directory's 891,607 listings. Most of those are duplica
 
 | Count | Number | Meaning |
 |---|---|---|
-| Owned / installed | 5,913 | In `custom-skills/`, catalogued in `SKILLS-CATALOG.csv` |
+| Owned / installed | 5,923 | In `custom-skills/`, catalogued in `SKILLS-CATALOG.csv` |
 | Discovered (Batch 1) | 4,500 raw → 4,065 deduped | Top 100 of 45 searches across all disciplines A–O |
 | Already owned among discovered | 1,094 | Name match against your folders |
 | New candidates | 2,971 | In `DISCOVERY-BATCH-1.csv`; candidates 1-200 grade-checked, 24 installed |
@@ -35,7 +35,7 @@ Coverage honesty: Batch 1 is the top 100 results of 45 keyword searches out of 8
 
 ## Key files
 
-- `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` — your 5,913 owned skills, 20 fields each
+- `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` — your 5,923 owned skills, 20 fields each
 - `MASTER-SKILLS-INDEX.md` — counts per category + discovery summary
 - `DISCOVERY-BATCH-1.csv` / `.md` — new candidates from skillsdirectory.com
 - `SECURITY-REPORT.md` — grade policy (A–F), heuristic scan results, quarantine rules
@@ -56,4 +56,4 @@ Coverage honesty: Batch 1 is the top 100 results of 45 keyword searches out of 8
 
 ## Batch status
 
-Batches 2-4 done 2026-12-30: candidates 1-300 grade-checked (A239 B17 C2 D1 UNVERIFIED41), 34 Grade-A skills installed text-only (5,879 → 5,913). Next: grade-check candidates 301-400, manual-inspect queues, re-check unverified. See `PROGRESS.md`.
+Batches 2-5 done: candidates 1-400 grade-checked, 44 Grade-A skills installed text-only (5,879 → 5,923). Next: grade-check candidates 401-500, manual-inspect queues, re-check unverified. See `PROGRESS.md`.

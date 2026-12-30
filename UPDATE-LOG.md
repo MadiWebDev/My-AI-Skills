@@ -47,3 +47,11 @@
 - User approval: "Install all 10, one full commit" (small-slice drive ended; batches = one commit). Sources: ruvnet/ruflo @f991fe5 x6, rohitg00/ai-engineering-from-scratch @84cd257 x3, hindsightai/hindsight @0325b81 x1; all MIT, Grade A 100/100. No security execution-risk check triggered.
 - Installed 10 single-SKILL.md text-only + LICENSE: api-docs, doc-gen, research-synthesize, sublinear-solver, validate-plugin, adr-review, build-project, course-guide, learn-mcp, ship-it. No scripts/hooks/MCP/keys, nothing executed, nothing excluded (no sibling files upstream).
 - Counts: 5,903 -> 5,913 custom skills; diff = exactly the 10 new folders; zero overwrites/collisions; frontmatter parses all 10; skill_search finds adr-review, validate-plugin, sublinear-solver, learn-mcp. Catalog 5,913 rows (OWN-05904..OWN-05913), XLSX regenerated.
+
+## 2026-12-30 — Grade-check 301-400 (Batch 5 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 546-693) from public skillsdirectory pages, fetched sequentially: A 91, B 1, C 1, D 0, F 1, UNVERIFIED 6 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only), manual-inspection 45 (CLI-Anything runtime scripts/package installs, Mem0 Grade B + API key, title-only/overlap), hold 36 (system_prompts_leaks provenance 22, oh-my-openagent/opencode Sustainable Use License 14), do-not-install 2 (Grade C sci-core-pdf-explore prompt-injection-pattern finding; LinkedIn scraping CLI), reject 1 (Grade F cli-anything-adguardhome, curl pipe-to-shell), unverified-hold 6.
+- DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade5.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-301-400.csv/.md, PROPOSED-INSTALL-BATCH-5.md. Nothing installed or pushed.
+
+- 2026-12-31: Batch 5 install complete — 10 Grade-A skills text-only (5,913 → 5,923) after explicit blocked-repo yes; catalog 5,923 rows; one-full-commit push prepared.

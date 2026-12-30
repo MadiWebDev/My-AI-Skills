@@ -60,3 +60,7 @@ Remaining candidates stay NOT RATED until grade-checked; 41 UNVERIFIED across Ba
 4. Installer enforces: exact-command confirmation, Grade F refusal, Grade D type-the-name, NOT RATED/C extra warning, shell-chaining commands refused, uninstall only for manifest-managed installs, owned `custom-skills` never touched.
 5. Updates never replace a trusted skill silently — `tools/update_check.py` only reports; re-audit on change.
 6. Defensive/authorized security skills only.
+
+## Batch 5 (2026-12-31)
+
+Candidates 301-400 grade-checked: A91 B1 C1 F1 UNVERIFIED6. 10 Grade-A 100/100 installed text-only after explicit blocked-repo yes (thedaviddias/Front-End-Checklist MIT x9, openinterpreter/openinterpreter Apache-2.0 x1); agents/openai.yaml excluded, nothing executed. Grade F curl pipe-to-shell rejected; prompt-injection-pattern Grade C do-not-install.

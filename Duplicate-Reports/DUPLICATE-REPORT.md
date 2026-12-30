@@ -94,3 +94,7 @@ Re-checked the 9 newly installed Batch-3 skills against the 5,894 prior owned na
 ## Batch 4 addendum (2026-12-30)
 - 10 Batch-4 Grade-A installs re-checked vs owned folders/descriptions: 0 name collisions, catalogued Unique (OWN-05904..OWN-05913). Capability overlap (api-docs/doc-gen vs owned doc skills) noted; nothing deleted or merged.
 - Flagged-row count unchanged: 612 of 5,913.
+
+## Batch 5 re-check (2026-12-31)
+
+10 new skills: 0 folder collisions vs 5,913 owned, before/after diff exactly 10 folders (5,913 → 5,923), zero overwrites.

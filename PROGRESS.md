@@ -50,3 +50,8 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 4 install complete (2026-12-30)
 - 10 installed text-only after user approval "Install all 10, one full commit"; counts 5,903 -> 5,913, zero overwrites, skill-search verified. Catalog/docs updated in one full commit (XLSX binary separate web upload).
+
+## Batch 5 grade-check (2026-12-30)
+- Candidates 301-400 (ranks 546-693) grade-checked sequentially, zero 429s: A 91 / B 1 / C 1 / F 1 / UNVERIFIED 6. Proposed install batch = 10 (6 core + 4 optional, Front-End-Checklist MIT + openinterpreter Apache-2.0), awaiting user approval. system_prompts_leaks provenance held (27, incl. Grade C prompt-injection-pattern), oh-my Sustainable Use License held (15), CLI-Anything runtime queue (24, Grade F adguardhome rejected), LinkedIn scraping do-not-install.
+
+- Batch 5 (2026-12-31): candidates 301-400 graded A91 B1 C1 F1 UNVERIFIED6; 10 installed text-only → 5,923 skills. Candidates grade-checked 400/2,971.

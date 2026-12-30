@@ -2,22 +2,22 @@
 
 Generated 2026-12-30 (Phase 1); refreshed 2026-12-30 after Batch 3 install. Full searchable data: `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` (owned) and `DISCOVERY-BATCH-1.csv` (candidates).
 
-## Owned skills by category — 5,913 total
+## Owned skills by category — 5,923 total
 
 Classifier: transparent keyword scoring, documented in `CLASSIFIER.md`. Single-category assignment; 495 (8.4%) landed in Other/Unclassified.
 
 | Category | Count | Index |
 |---|---|---|
 | AI-Agents | 1,612 | [AI-Agents/README.md](AI-Agents/README.md) |
-| Development | 935 | [Development/README.md](Development/README.md) |
+| Development | 938 | [Development/README.md](Development/README.md) |
 | Other (incl. 495 Unclassified, 3D-Design 85, Finance 41, Productivity 38, Healthcare 32) | 717 | [Other/README.md](Other/README.md) |
-| Testing-QA | 641 | [Testing-QA/README.md](Testing-QA/README.md) |
+| Testing-QA | 645 | [Testing-QA/README.md](Testing-QA/README.md) |
 | Business | 299 | [Business/README.md](Business/README.md) |
 | DevOps | 273 | [DevOps/README.md](DevOps/README.md) |
 | Marketing | 213 | [Marketing/README.md](Marketing/README.md) |
 | UI-UX | 204 | [UI-UX/README.md](UI-UX/README.md) |
 | Security | 194 | [Security/README.md](Security/README.md) |
-| SEO | 167 | [SEO/README.md](SEO/README.md) |
+| SEO | 170 | [SEO/README.md](SEO/README.md) |
 | Video-Generation | 157 | [Video-Generation/README.md](Video-Generation/README.md) |
 | Analytics | 153 | [Analytics/README.md](Analytics/README.md) |
 | Documentation | 123 | [Documentation/README.md](Documentation/README.md) |
@@ -26,7 +26,7 @@ Classifier: transparent keyword scoring, documented in `CLASSIFIER.md`. Single-c
 | Image-Generation | 54 | [Image-Generation/README.md](Image-Generation/README.md) |
 | Blockchain-Web3 | 24 | [Blockchain-Web3/README.md](Blockchain-Web3/README.md) |
 | Education | 16 | [Education/README.md](Education/README.md) |
-| **Total** | **5,913** | |
+| **Total** | **5,923** | |
 
 All owned rows: Installation Status = Installed (Muse), Local Folder = `custom-skills/<folder>`. Security Grade = NOT RATED except the 15 Batch-2 + 9 Batch-3 installs (Grade A 100/100, grade-checked 2026-12-30). 2,069 rows carry a frontmatter source repo (labelled unverified live); license UNVERIFIED on 1,841 rows. Nothing was invented to fill gaps.
 
@@ -52,8 +52,8 @@ Warnings that matter: registry "stars" are repository-level and sometimes implau
 
 - Duplicate-flagged owned rows: 612 (name 70 rows/35 groups · description 8/4 · templated-content 563/55); Unique: 5,267. Nothing deleted. See `Duplicate-Reports/DUPLICATE-REPORT.md`.
 - Review-High (heuristic): 319 owned → `MANUAL-REVIEW.md`, `Quarantined/README.md`.
-- Ready: 5,913 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 Grade-A added 2026-12-30) → `READY-TO-INSTALL.md`.
+- Ready: 5,923 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 Grade-A) → `READY-TO-INSTALL.md`.
 
 ## Separate counts (never merged)
 
-Discovered 4,065 deduped · Verified 265 grade-checked (Batches 2-4) · Downloaded 34 text-only (Batches 2-4) · Security-approved 34 Grade-A · Installed 5,913 (5,879 pre-existing + 15 Batch-2 + 9 Batch-3 + 10 Batch-4) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).
+Discovered 4,065 deduped · Verified 359 grade-checked (Batches 2-5) · Downloaded 44 text-only (Batches 2-5) · Security-approved 44 Grade-A · Installed 5,923 (5,879 pre-existing + 15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).
