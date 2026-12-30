@@ -2,8 +2,7 @@
 
 **24** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Blockchain-Web3` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Blockchain-Web3` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -36,3 +35,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **traderspy-trading-signals** (`custom-skills/traderspy-trading-signals`) — Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status ag…
 - **web3-rate-limiting-circuit-breaker** (`custom-skills/web3-rate-limiting-circuit-breaker`) — On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers,…
 - **web3-transaction-relayer-pool** (`custom-skills/web3-transaction-relayer-pool`) — Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance re…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **24** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline O, first-seen search group): 377 deduped, 346 not owned, 5 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
