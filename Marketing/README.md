@@ -1,9 +1,8 @@
 # Marketing — owned skills index
 
-**210** owned (already-installed) skills classified here.
+**212** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Marketing` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Marketing` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -41,3 +40,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **agency-scenario-marketing-campaign** (`custom-skills/agency-scenario-marketing-campaign`) — Use when a specialist strategy role is needed: Agency role: scenario marketing campaign (strategy)
 - **apify-competitor-intelligence** (`custom-skills/apify-competitor-intelligence`) — Analyze competitor strategies, content, pricing, ads, and market positioning across Google Maps, Booking.com,…
 - **apify-content-analytics** (`custom-skills/apify-content-analytics`) — Track engagement metrics, measure campaign ROI, and analyze content performance across Instagram, Facebook, Y…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **212** of 5,894 total.
+- New Batch-2 Grade-A installs here: `guizang-ppt` (OWN-05884), `kami-landing` (OWN-05894).
+- Discovery candidates (discipline H, first-seen search group): 260 deduped, 164 not owned, 9 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
