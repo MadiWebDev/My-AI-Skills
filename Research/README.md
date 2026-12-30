@@ -1,9 +1,8 @@
 # Research — owned skills index
 
-**56** owned (already-installed) skills classified here.
+**57** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Research` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Research` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -37,3 +36,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **go-in-depth** (`custom-skills/go-in-depth`) — Go in depth harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited re…
 - **groundsocial-subreddit-research** (`custom-skills/groundsocial-subreddit-research`) — Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions…
 - **idea-os** (`custom-skills/idea-os`) — Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files:…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **57** of 5,894 total.
+- New Batch-2 Grade-A installs here: `hps-academic-paper` (OWN-05885).
+- Discovery candidates (discipline K, first-seen search group): 260 deduped, 200 not owned, 2 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
