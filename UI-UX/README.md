@@ -2,8 +2,7 @@
 
 **203** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `UI-UX` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `UI-UX` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -38,3 +37,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **better-accessibility** (`custom-skills/better-accessibility`) — Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, mo…
 - **better-colors** (`custom-skills/better-colors`) — Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats an…
 - **better-interface** (`custom-skills/better-interface`) — Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI pol…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **203** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline J, first-seen search group): 183 deduped, 128 not owned, 6 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
