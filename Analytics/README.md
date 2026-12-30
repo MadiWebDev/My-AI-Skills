@@ -1,9 +1,8 @@
 # Analytics — owned skills index
 
-**148** owned (already-installed) skills classified here.
+**151** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Analytics` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Analytics` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -36,3 +35,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **brendangregg-use-tsa** (`custom-skills/brendangregg-use-tsa`) — Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus…
 - **bugcrowd-reporting** (`custom-skills/bugcrowd-reporting`) — Bugcrowd-specific reporting tactics complementing report-writing
 - **business-analyst** (`custom-skills/business-analyst`) — Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Bu…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **151** of 5,894 total.
+- New Batch-2 Grade-A installs here: `data-report` (OWN-05882), `hps-y2k-chrome` (OWN-05886), `huashu-sparkline-arc` (OWN-05893).
+- Discovery candidates (discipline K, first-seen search group): 260 deduped, 200 not owned, 2 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
