@@ -1,10 +1,10 @@
 # My AI Skills Library
 
-Your personal, searchable library of AI agent skills — built 2026-12-30; Phase 1 + Batch 2 grade-check/install pushed to GitHub.
+Your personal, searchable library of AI agent skills — built 2026-12-30; Phase 1 + Batches 2-3 grade-check/install pushed to GitHub.
 
 ## What this is, in plain words
 
-You own **5,894 skills** installed locally (in `custom-skills/`). This library catalogues every one of them — name, category, description, duplicate status and security flags — so you can search and pick the right skill fast. It also records **2,971 new candidate skills** discovered from [skillsdirectory.com](https://www.skillsdirectory.com/) that you do not own yet, of which the top 100 were grade-checked in Batch 2 and 15 Grade-A skills were installed text-only on 2026-12-30.
+You own **5,903 skills** installed locally (in `custom-skills/`). This library catalogues every one of them — name, category, description, duplicate status and security flags — so you can search and pick the right skill fast. It also records **2,971 new candidate skills** discovered from [skillsdirectory.com](https://www.skillsdirectory.com/) that you do not own yet, of which candidates 1-200 were grade-checked in Batches 2-3 and 24 Grade-A skills were installed text-only on 2026-12-30.
 
 It does **not** copy the directory's 891,607 listings. Most of those are duplicates/forks of the same skills, and copying skill bodies wholesale would be a license and security problem. Instead: this repo holds the catalog, category indexes, installer and reports; a skill's actual files are installed on demand from its original repository, only after you confirm.
 
@@ -12,13 +12,13 @@ It does **not** copy the directory's 891,607 listings. Most of those are duplica
 
 | Count | Number | Meaning |
 |---|---|---|
-| Owned / installed | 5,894 | In `custom-skills/`, catalogued in `SKILLS-CATALOG.csv` |
+| Owned / installed | 5,903 | In `custom-skills/`, catalogued in `SKILLS-CATALOG.csv` |
 | Discovered (Batch 1) | 4,500 raw → 4,065 deduped | Top 100 of 45 searches across all disciplines A–O |
 | Already owned among discovered | 1,094 | Name match against your folders |
-| New candidates | 2,971 | In `DISCOVERY-BATCH-1.csv`; top 100 grade-checked, 15 installed |
-| Grade-checked (Batch 2) | 100 | A67 B3 C1 UNVERIFIED29 — see `GRADE-CHECK-TOP100.md` |
-| Security-approved | 15 | Grade A 100/100, installed text-only; rest NOT RATED until checked |
-| Downloaded | 15 | Batch-2 text-only copies; no scripts/hooks executed |
+| New candidates | 2,971 | In `DISCOVERY-BATCH-1.csv`; candidates 1-200 grade-checked, 24 installed |
+| Grade-checked (Batches 2-3) | 200 | A152 B12 C1 UNVERIFIED35 — see `GRADE-CHECK-TOP100.md`, `GRADE-CHECK-101-200.md` |
+| Security-approved | 24 | Grade A 100/100, installed text-only; rest NOT RATED until checked |
+| Downloaded | 24 | Batch-2/3 text-only copies; no scripts/hooks executed |
 | Rejected | 0 | Grade D/F policy exists; no grades verified yet |
 | Duplicate-flagged (owned) | 612 rows | See `Duplicate-Reports/DUPLICATE-REPORT.md` |
 | Manual-review queue | 319 owned + top candidates | See `MANUAL-REVIEW.md` |
@@ -35,7 +35,7 @@ Coverage honesty: Batch 1 is the top 100 results of 45 keyword searches out of 8
 
 ## Key files
 
-- `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` — your 5,894 owned skills, 20 fields each
+- `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` — your 5,903 owned skills, 20 fields each
 - `MASTER-SKILLS-INDEX.md` — counts per category + discovery summary
 - `DISCOVERY-BATCH-1.csv` / `.md` — new candidates from skillsdirectory.com
 - `SECURITY-REPORT.md` — grade policy (A–F), heuristic scan results, quarantine rules
@@ -56,4 +56,4 @@ Coverage honesty: Batch 1 is the top 100 results of 45 keyword searches out of 8
 
 ## Batch status
 
-Batch 2 done 2026-12-30: top 100 candidates grade-checked (A67 B3 C1 UNVERIFIED29), 15 Grade-A skills installed text-only (5,879 → 5,894). Next: grade-check candidates 101–200, manual-inspect 29, re-check 29 unverified. See `PROGRESS.md`.
+Batches 2-3 done 2026-12-30: candidates 1-200 grade-checked (A152 B12 C1 UNVERIFIED35), 24 Grade-A skills installed text-only (5,879 → 5,903). Next: grade-check candidates 201-300, manual-inspect queues, re-check unverified. See `PROGRESS.md`.
