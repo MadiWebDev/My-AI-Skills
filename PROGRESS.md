@@ -38,3 +38,6 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 2 install complete (2026-12-30)
 - 15 installed text-only after user's explicit blocked-repo yes; counts 5,879 -> 5,894, zero overwrites. Kanban Codex Lane not installed (removed upstream). Grade results already pushed (head eede88a5); install docs push pending taps.
+
+## Batch 3 grade-check (2026-12-30)
+- Candidates 101-200 (ranks 292-412) grade-checked sequentially, zero 429s: A 85 / B 9 / UNVERIFIED 6. Proposed install batch = 9 (5 core + 4 optional templates, all open-design), awaiting user approval. AGPL (OpenMontage 31, worldmonitor 4) and CC BY-NC-SA held; stitch-design-taste + security-audit already owned.

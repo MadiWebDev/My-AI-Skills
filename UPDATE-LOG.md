@@ -24,3 +24,9 @@
 - Installed 15 text-only: touchdesigner-mcp, caveman-review, data-report, deck-guizang-editorial, guizang-ppt, hps-academic-paper, hps-y2k-chrome, html-ppt-obsidian-claude-gradient, html-ppt-testing-safety-alert, html-ppt-weekly-report, html-ppt-zhangzara-broadside, html-ppt-zhangzara-cobalt-grid, html-ppt-zhangzara-coral, huashu-sparkline-arc, kami-landing. Kanban Codex Lane NOT installed (removed upstream, no substitute).
 - Method: skill text/html/css/md + LICENSE only extracted from source repos; excluded touchdesigner-mcp scripts/setup.sh, 3x open-design.json, 3x template.json; no hooks/MCP/keys, nothing executed.
 - Counts: 5,879 -> 5,894 custom skills; before/after folder diff = exactly the 15 new folders; zero overwrites/collisions; all 15 SKILL.md frontmatter parses; skill_search finds caveman-review, data-report, touchdesigner-mcp.
+
+## 2026-12-30 — Grade-check 101-200 (Batch 3 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 292-412) from public skillsdirectory pages, fetched sequentially with polite delays: A 85, B 9, C 0, D 0, F 0, UNVERIFIED 6 (grade section absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 9 (5 core distinct + 4 optional templates, all nexu-io/open-design Apache-2.0), manual-inspection 25, hold 45 (mostly OpenMontage/worldmonitor AGPL-3.0 + CC BY-NC-SA + repo-specific), do-not-install 15 (incl. already-owned stitch-design-taste + security-audit duplicates, yt-dlp route), unverified-hold 6.
+- DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade3.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-101-200.csv/.md, PROPOSED-INSTALL-BATCH-3.md. Nothing installed or pushed.
