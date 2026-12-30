@@ -1,0 +1,11 @@
+# Local state / caches (regenerable; stats summaries are copied into docs)
+.state/
+__pycache__/
+*.pyc
+
+# Installer runtime state (per-machine)
+Installation-Scripts/**/install-log.csv
+Installation-Scripts/**/managed-skills.json
+
+# Update reports are generated locally; keep the log, not every report
+UPDATE-REPORT-*.md

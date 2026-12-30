@@ -1,0 +1,31 @@
+# PROGRESS — My-AI-Skills Phase 1
+
+Started/completed (local): 2026-12-30 (Asia/Karachi)
+Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/spending, no executing downloaded/third-party scripts.
+
+## Verified starting facts
+- Target repo `MadiWebDev/My-AI-Skills`: exists, public, empty at commission. Push later = user approval taps (~110KB per push_files chunk).
+- Owned local bodies: 5,879 folders with SKILL.md in `~/workspace/custom-skills` (verified by count 2026-12-30).
+- skillsdirectory.com: 891,607 indexed skills (2026-12-30 homepage). Public registry API, no security grades in registry; v1 grade API needs key — no signup, grades NOT RATED unless read on a public page.
+- Architecture: repo = catalog + category indexes + installer + update automation + security/duplicate reports. Skill bodies install on demand from original repos after confirmation. Owned bodies stay in custom-skills and are catalogued by local path. No wholesale copying of 891k mostly-duplicate listings (license/security/feasibility). See DECISIONS.md.
+
+## Batches
+- [x] A. Owned catalog: 5,879 rows, 20 fields, CSV+XLSX, classifier (CLASSIFIER.md), duplicates 612 flagged rows, heuristic flags (319 Review-High), category README indexes, duplicate report.
+- [x] B. Discovery Batch 1: 45 queries A–O, 4,500 raw → 4,065 deduped → 1,094 owned → 2,971 new. All NOT RATED, 0 registry-verified. Cache in `.state/discovery-cache/` (45 files, gitignored).
+- [x] C. Installer + agent guides + update automation: PowerShell menu installer (static-reviewed, untested on Windows — no pwsh on VM), per-agent wrappers, AGENT-COMPATIBILITY (OpenClaw UNVERIFIED), update_check.py (offline cache test passed after cache-format alignment fix).
+- [x] D. Coordinator docs + QC + ZIP + local git commit. QC: catalog rows 5,879, unique IDs, category sum, discovery reconciliation, XLSX read-back 5,880×20, py_compile all tools.
+
+## Push estimate (not pushed)
+- 82 files, 7,207,915 bytes excluding `.state/`/`.git`.
+- 79 small files = 422,051 bytes → est. **4–5 approval taps** via push_files (~110KB/chunk, JSON escaping).
+- 3 large files exceed ~128KB single-file push_files limit and need GitHub web-UI upload (or a split/LFS decision): SKILLS-CATALOG.csv (2.90MB), DISCOVERY-BATCH-1.csv (2.78MB), SKILLS-CATALOG.xlsx (1.11MB).
+
+## Next batch (Batch 2, needs user approval)
+1. Grade-check top ~50–100 new candidates on public skillsdirectory pages + source repos (owner, license, last update, scripts/hooks, credential/network behaviour).
+2. Install one approved batch only (confirm-everything installer; skip owned; never overwrite).
+3. Push Phase 1 to GitHub: 4–5 taps + 3 web-UI uploads.
+4. Optional: deeper discovery pagination per discipline; review 319 Review-High owned skills; dedupe decisions on 612 flagged rows (nothing deleted without approval).
+
+## Resume notes
+- State/cache under `.state/` (gitignored, excluded from ZIP). Regenerate catalog: `python3 tools/build_catalog.py`. Rerun discovery from cache: `python3 tools/discovery_batch1.py` (`--refresh` re-queries). Update check: `python3 tools/update_check.py --offline`.
+- Counts stay separate: discovered / verified / downloaded / approved / installed / unverified / rejected / duplicate. Never claim complete catalog coverage of skillsdirectory.com.

@@ -1,0 +1,13 @@
+# Ready to Install / Already Installed
+
+Generated 2026-12-30.
+
+## Already installed and ready to use: 5,879 owned skills
+
+These live in `~/workspace/custom-skills/<folder>` (Muse) and are catalogued in SKILLS-CATALOG.csv / .xlsx with Local Folder paths. No reinstall needed. Category counts are in MASTER-SKILLS-INDEX.md; search the catalog by name/category.
+
+Caveat: 319 of the 5,879 are flagged Review-High by heuristic scan — see MANUAL-REVIEW.md before relying on those. All owned skills are Security Grade NOT RATED (no grade was verified); 'ready' means installed locally, not security-approved.
+
+## New skills ready to install: 0
+
+Discovery Batch 1 found 2,971 new candidates, but every one is NOT RATED and registry-unverified in the sample, so none is approved yet. Batch 2 = grade-check top candidates on public pages/source repos, then a user-approved install batch. The Windows installer (Installation-Scripts/Windows/Install-Skills.ps1) enforces confirmation and refuses Grade F.
