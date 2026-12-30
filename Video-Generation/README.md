@@ -2,8 +2,7 @@
 
 **156** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Video-Generation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Video-Generation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -43,3 +42,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **audiogram** (`custom-skills/audiogram`) — Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”.
 - **awesome-video** (`custom-skills/awesome-video`) — Make a finished video (MP4) from code on the user's machine: launch films, explainers, demos, shorts, animate…
 - **azure-ai-transcription-py** (`custom-skills/azure-ai-transcription-py`) — Azure AI Transcription SDK for Python. Use for audio-file transcription with timestamps; distinguish this cli…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **156** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline G, first-seen search group): 161 deduped, 115 not owned, 1 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
