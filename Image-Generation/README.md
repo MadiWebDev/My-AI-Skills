@@ -2,8 +2,7 @@
 
 **54** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Image-Generation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Image-Generation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -39,3 +38,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **genmagic-media** (`custom-skills/genmagic-media`) — Generate AI videos, images, music, speech, and vector assets via GenMagic OpenAI-compatible REST API, MCP ser…
 - **image** (`custom-skills/image`) — When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (…
 - **image-alt-tag-generator** (`custom-skills/image-alt-tag-generator`) — Image Alt Tag Generator. Use when working with image or accurate image description and page context.
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **54** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline F, first-seen search group): 386 deduped, 355 not owned, 6 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
