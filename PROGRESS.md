@@ -29,3 +29,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 ## Resume notes
 - State/cache under `.state/` (gitignored, excluded from ZIP). Regenerate catalog: `python3 tools/build_catalog.py`. Rerun discovery from cache: `python3 tools/discovery_batch1.py` (`--refresh` re-queries). Update check: `python3 tools/update_check.py --offline`.
 - Counts stay separate: discovered / verified / downloaded / approved / installed / unverified / rejected / duplicate. Never claim complete catalog coverage of skillsdirectory.com.
+
+## Batch 2 grade-check (2026-12-30)
+- Top 100 not-owned candidates grade-checked: A 67 / B 3 / C 1 / UNVERIFIED 29. Proposed install batch = 16 (5 core + 11 optional templates), awaiting user approval. 25 UNVERIFIED pages need slow re-fetch after 429 rate limit.
+
+## Batch 2 install attempt (2026-12-30)
+- Approved 16: 0 installed. Kanban Codex Lane skipped (removed from source repo). Other 15 blocked by security execution-risk check on source-repo clones (caveman, open-design, hermes-official-plugins); awaiting user's fresh explicit yes naming those repos. Counts unchanged 5,879.

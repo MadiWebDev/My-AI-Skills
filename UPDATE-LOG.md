@@ -6,3 +6,15 @@
 - Category README indexes, MASTER-SKILLS-INDEX, SECURITY-REPORT, duplicate report, agent compatibility (Claude Code/Codex/Cursor/OpenCode verified from official docs; OpenClaw UNVERIFIED), Windows PowerShell installer (static-reviewed, untested on Windows), update-check automation (offline/mock tested).
 - Nothing pushed to GitHub, nothing installed, no sign-ups/keys/spending, no third-party scripts executed.
 - Next: Batch 2 grade-check of top candidates → user-approved install batch; GitHub push in approved taps (+ web-UI upload for the 3 large catalog files).
+
+## 2026-12-30 — Grade-check Top 100 (Batch 2 preparation, local only)
+- Grade-checked first 100 not-owned Discovery Batch 1 candidates from public skillsdirectory pages: A 67, B 3, C 1, D 0, F 0, UNVERIFIED 29 (25 blocked by site 429 rate limit during parallel fetching, not retried; 4 pages showed no grade).
+- Verdicts: approve 16 (5 core distinct + 11 optional HTML templates), manual-inspection 29, hold 16, do-not-install-by-default 10, unverified-hold 29.
+- DISCOVERY-BATCH-1.csv updated for 71 verified rows only (grade/verification/install command where shown); row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-TOP100.csv/.md, PROPOSED-INSTALL-BATCH-2.md. Nothing installed or pushed.
+
+## 2026-12-30 — Batch 2 install attempt (approved 16, BLOCKED, 0 installed)
+- User approved installing all 16 proposed skills. Before count 5,879 custom skills; after count 5,879; zero overwrites; nothing installed.
+- Kanban Codex Lane: SKIPPED — skill folder no longer exists in NousResearch/hermes-agent (checked current repo paths skills/ and optional-skills/ autonomous-ai-agents/kanban-codex-lane; search_code 0 results). No substitute installed.
+- Touchdesigner Mcp located at NousResearch/hermes-official-plugins touchdesigner/skills/touchdesigner-mcp/SKILL.md (moved out of hermes-agent; MIT in frontmatter).
+- Remaining 15 (Touchdesigner Mcp, Caveman Review, Data Report, Deck Guizang Editorial + 11 open-design templates): BLOCKED — shallow-cloning the three source repos (JuliusBrussee/caveman, nexu-io/open-design, NousResearch/hermes-official-plugins) triggered a security execution-risk check. Per install rules, work stopped for those repos; no files copied, nothing executed, no workaround. Installing these 15 needs the user's fresh explicit yes naming these blocked repos, after which skill text only will be copied (no scripts/hooks/MCP/keys).
