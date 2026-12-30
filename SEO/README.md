@@ -2,8 +2,7 @@
 
 **167** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `SEO` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `SEO` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -40,3 +39,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **dataforseo-serp** (`custom-skills/dataforseo-serp`) — Use DataForSEO exports or an authorized connection to cluster keywords by SERP overlap, validate page intent…
 - **directory-submissions** (`custom-skills/directory-submissions`) — When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which direct…
 - **domain-authority-simulator** (`custom-skills/domain-authority-simulator`) — Domain Authority Simulator. Use when working with domain signals and an explicit scoring rubric.
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **167** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline I, first-seen search group): 177 deduped, 92 not owned, 0 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
