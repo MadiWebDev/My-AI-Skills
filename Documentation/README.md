@@ -1,9 +1,8 @@
 # Documentation — owned skills index
 
-**114** owned (already-installed) skills classified here.
+**121** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Documentation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Documentation` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -37,3 +36,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **crossframe-essay** (`custom-skills/crossframe-essay`) — Use when explicit CrossFrame work needs a Chinese critical insight essay, commentary, concept essay, public p…
 - **doc-coauthoring** (`custom-skills/doc-coauthoring`) — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write docume…
 - **docs-architect** (`custom-skills/docs-architect`) — Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **121** of 5,894 total.
+- New Batch-2 Grade-A installs here: `deck-guizang-editorial` (OWN-05883), `html-ppt-obsidian-claude-gradient` (OWN-05887), `html-ppt-testing-safety-alert` (OWN-05888), `html-ppt-weekly-report` (OWN-05889), `html-ppt-zhangzara-broadside` (OWN-05890), `html-ppt-zhangzara-cobalt-grid` (OWN-05891), `html-ppt-zhangzara-coral` (OWN-05892).
+- Discovery candidates (discipline N, first-seen search group): 181 deduped, 133 not owned, 4 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
