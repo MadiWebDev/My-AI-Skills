@@ -49,5 +49,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Marketing` (method: 
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **213** of 5,903 total.
+- Owned in this category: **213** of 5,913 total.
 - New Batch-3 Grade-A installs here: `social-media-dashboard` (OWN-05900).

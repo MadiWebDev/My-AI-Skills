@@ -42,3 +42,8 @@
 - Verdicts: approve 10 (6 core + 4 optional, MIT, text-only), manual-inspection 42, hold 36 (Remotion custom license/internal 13, Mole GPL-3.0, LobeHub custom license, overlaps), do-not-install 6 (Strix pentesting offensive route + hooks/external-service), unverified-hold 6. system_prompts_leaks (28, CC0) held for provenance/overlap inspection; none proposed.
 - DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade4.csv kept local (gitignored).
 - Outputs: GRADE-CHECK-201-300.csv/.md, PROPOSED-INSTALL-BATCH-4.md. Nothing installed or pushed.
+
+## 2026-12-30 — Batch 4 install complete (10 installed, one full commit)
+- User approval: "Install all 10, one full commit" (small-slice drive ended; batches = one commit). Sources: ruvnet/ruflo @f991fe5 x6, rohitg00/ai-engineering-from-scratch @84cd257 x3, hindsightai/hindsight @0325b81 x1; all MIT, Grade A 100/100. No security execution-risk check triggered.
+- Installed 10 single-SKILL.md text-only + LICENSE: api-docs, doc-gen, research-synthesize, sublinear-solver, validate-plugin, adr-review, build-project, course-guide, learn-mcp, ship-it. No scripts/hooks/MCP/keys, nothing executed, nothing excluded (no sibling files upstream).
+- Counts: 5,903 -> 5,913 custom skills; diff = exactly the 10 new folders; zero overwrites/collisions; frontmatter parses all 10; skill_search finds adr-review, validate-plugin, sublinear-solver, learn-mcp. Catalog 5,913 rows (OWN-05904..OWN-05913), XLSX regenerated.

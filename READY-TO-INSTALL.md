@@ -2,7 +2,7 @@
 
 Generated 2026-12-30.
 
-## Already installed and ready to use: 5,903 owned skills (5,879 Phase 1 + 15 Batch 2 + 9 Batch 3 Grade-A installs, 2026-12-30)
+## Already installed and ready to use: 5,913 owned skills (5,879 Phase 1 + 15 Batch 2 + 9 Batch 3 + 10 Batch 4 Grade-A installs, 2026-12-30)
 
 These live in `~/workspace/custom-skills/<folder>` (Muse) and are catalogued in SKILLS-CATALOG.csv / .xlsx with Local Folder paths. No reinstall needed. Category counts are in MASTER-SKILLS-INDEX.md; search the catalog by name/category.
 

@@ -42,9 +42,15 @@ Candidates 101-200 grade-checked sequentially on public skillsdirectory pages (z
 
 Installed: **9 of 9 approved**, all nexu-io/open-design (Apache-2.0), text-only, open-design.json/scripts excluded, nothing executed, no hooks/MCP/keys. Held: OpenMontage/worldmonitor (AGPL-3.0), CC BY-NC-SA template; rejected: yt-dlp-route skills. Owned total 5,894 → **5,903**.
 
+## Batch 4 grade-check + install (2026-12-30)
+
+Candidates 201-300 (ranks 416-545), sequential fetch, zero 429s: A 87, B 5, C 1, D 1, F 0, UNVERIFIED 6. Verdicts: approve 10, manual-inspection 42, hold 36, do-not-install 6, unverified-hold 6.
+
+Installed: **10 of 10 approved**, all Grade A 100/100, MIT (ruvnet/ruflo x6, rohitg00/ai-engineering-from-scratch x3, hindsightai/hindsight x1), single SKILL.md text-only + LICENSE, nothing executed, no hooks/MCP/keys, no security check triggered. Held/rejected: Strix pentesting (offensive, incl. C 71/100 pipe-to-shell + D), Remotion custom-license/internal, Mole GPL-3.0, LobeHub custom-license, system_prompts_leaks provenance. Owned total 5,903 -> **5,913**.
+
 ## Discovery candidates
 
-Remaining candidates stay NOT RATED until grade-checked; 35 UNVERIFIED across Batches 2-3 need a slow re-fetch, manual-inspection queues are in `MANUAL-REVIEW.md` / grade-check CSVs.
+Remaining candidates stay NOT RATED until grade-checked; 41 UNVERIFIED across Batches 2-4 need a slow re-fetch, manual-inspection queues are in `MANUAL-REVIEW.md` / grade-check CSVs.
 
 ## Standing rules
 

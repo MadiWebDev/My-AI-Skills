@@ -47,3 +47,6 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 4 grade-check (2026-12-30)
 - Candidates 201-300 (ranks 416-545) grade-checked sequentially, zero 429s: A 87 / B 5 / C 1 / D 1 / UNVERIFIED 6. Proposed install batch = 10 (6 core + 4 optional), awaiting user approval. Strix pentesting rejected (offensive), Remotion custom-license/internal held, system_prompts_leaks provenance inspection.
+
+## Batch 4 install complete (2026-12-30)
+- 10 installed text-only after user approval "Install all 10, one full commit"; counts 5,903 -> 5,913, zero overwrites, skill-search verified. Catalog/docs updated in one full commit (XLSX binary separate web upload).
