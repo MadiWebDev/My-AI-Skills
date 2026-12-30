@@ -35,3 +35,6 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 2 install attempt (2026-12-30)
 - Approved 16: 0 installed. Kanban Codex Lane skipped (removed from source repo). Other 15 blocked by security execution-risk check on source-repo clones (caveman, open-design, hermes-official-plugins); awaiting user's fresh explicit yes naming those repos. Counts unchanged 5,879.
+
+## Batch 2 install complete (2026-12-30)
+- 15 installed text-only after user's explicit blocked-repo yes; counts 5,879 -> 5,894, zero overwrites. Kanban Codex Lane not installed (removed upstream). Grade results already pushed (head eede88a5); install docs push pending taps.

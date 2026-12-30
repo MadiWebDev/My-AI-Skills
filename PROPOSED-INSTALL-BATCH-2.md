@@ -1,4 +1,4 @@
-# Proposed Install Batch 2 — APPROVED 2026-12-30, install BLOCKED (0 of 16 installed; see UPDATE-LOG.md)
+# Proposed Install Batch 2 — INSTALLED 2026-12-30 (15 of 16; Kanban Codex Lane removed upstream, not installed; see UPDATE-LOG.md)
 
 Proposed: **16 skills** = 5 core distinct + 11 optional templates. All Grade A with score shown, text/html only, no hooks, no keys needed for the skill text itself.
 
