@@ -2,8 +2,7 @@
 
 **931** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Development` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Development` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -45,3 +44,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **agency-engineering-fea-abaqus-engineer** (`custom-skills/agency-engineering-fea-abaqus-engineer`) — Use when a specialist engineering role is needed: Finite element analysis engineer specializing in Abaqus (St…
 - **agency-engineering-feishu-integration-developer** (`custom-skills/agency-engineering-feishu-integration-developer`) — Use when a specialist engineering role is needed: Full-stack integration expert specializing in the Feishu (L…
 - **agency-engineering-filament-optimization-specialist** (`custom-skills/agency-engineering-filament-optimization-specialist`) — Use when a specialist engineering role is needed: Expert in restructuring and optimizing Filament PHP admin i…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **931** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline B, first-seen search group): 351 deduped, 201 not owned, 11 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
