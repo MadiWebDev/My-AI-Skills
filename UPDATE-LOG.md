@@ -36,3 +36,9 @@
 - Installed 9 text-only: od-code-migration, od-nextjs-export, od-react-export, pptx-html-fidelity-audit, token-map, social-media-dashboard, swiss-user-research-video-template, trading-analysis-dashboard-template, weekly-update.
 - Excluded: 4x open-design.json, token-map example JSON, pptx-html-fidelity-audit scripts/ (2 .py). od-nextjs-export + od-react-export lacked upstream frontmatter; minimal name/description added locally from their own text. No hooks/MCP/keys, nothing executed.
 - Counts: 5,894 -> 5,903 custom skills; diff = exactly the 9 new folders; zero overwrites/collisions; frontmatter parses all 9; skill_search finds od-code-migration, pptx-html-fidelity-audit, token-map.
+
+## 2026-12-30 — Grade-check 201-300 (Batch 4 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 416-545) from public skillsdirectory pages, fetched sequentially: A 87, B 5, C 1, D 1, F 0, UNVERIFIED 6 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, MIT, text-only), manual-inspection 42, hold 36 (Remotion custom license/internal 13, Mole GPL-3.0, LobeHub custom license, overlaps), do-not-install 6 (Strix pentesting offensive route + hooks/external-service), unverified-hold 6. system_prompts_leaks (28, CC0) held for provenance/overlap inspection; none proposed.
+- DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade4.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-201-300.csv/.md, PROPOSED-INSTALL-BATCH-4.md. Nothing installed or pushed.
