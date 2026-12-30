@@ -36,9 +36,15 @@ Top 100 new candidates grade-checked on public skillsdirectory pages: **A 67 · 
 
 Installed: **15 of 16 approved** (Kanban Codex Lane removed upstream, not installed), text-only, 7 script/config files excluded, nothing executed, no hooks/MCP/keys. Sources: NousResearch/hermes-official-plugins (MIT), JuliusBrussee/caveman (Apache-2.0), nexu-io/open-design (Apache-2.0). Owned total 5,879 → **5,894**.
 
+## Batch 3 grade-check summary (2026-12-30)
+
+Candidates 101-200 grade-checked sequentially on public skillsdirectory pages (zero rate-limit blocks): **A 85 · B 9 · C 0 · D 0 · F 0 · UNVERIFIED 6** (no grade shown — no grades invented). Verdicts: approve 9, manual-inspection-first 25, hold 45, do-not-install 15, unverified-hold 6. Detail: `GRADE-CHECK-101-200.md` / `.csv`.
+
+Installed: **9 of 9 approved**, all nexu-io/open-design (Apache-2.0), text-only, open-design.json/scripts excluded, nothing executed, no hooks/MCP/keys. Held: OpenMontage/worldmonitor (AGPL-3.0), CC BY-NC-SA template; rejected: yt-dlp-route skills. Owned total 5,894 → **5,903**.
+
 ## Discovery candidates
 
-Remaining candidates stay NOT RATED until grade-checked; 29 UNVERIFIED need a slow re-fetch, 29 need manual inspection before any install.
+Remaining candidates stay NOT RATED until grade-checked; 35 UNVERIFIED across Batches 2-3 need a slow re-fetch, manual-inspection queues are in `MANUAL-REVIEW.md` / grade-check CSVs.
 
 ## Standing rules
 
