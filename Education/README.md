@@ -2,8 +2,7 @@
 
 **14** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Education` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Education` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -25,3 +24,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **scikit-learn** (`custom-skills/scikit-learn`) — Machine learning in Python with scikit-learn. Use for classification, regression, clustering, model evaluatio…
 - **teach** (`custom-skills/teach`) — Teach the user a new skill or concept, within this workspace.
 - **tutorial-engineer** (`custom-skills/tutorial-engineer`) — Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressiv…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **14** of 5,894 total.
+- New Batch-2 installs here: none.
+- Discovery candidates (discipline N, first-seen search group): 181 deduped, 133 not owned, 4 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
