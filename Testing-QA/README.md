@@ -1,9 +1,8 @@
 # Testing-QA — owned skills index
 
-**637** owned (already-installed) skills classified here.
+**638** owned (already-installed) skills classified here.
 Bodies stay in `~/workspace/custom-skills/`; this folder is an index only.
-Full data: filter `../SKILLS-CATALOG.csv` where Category = `Testing-QA` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED
-for all owned rows; check Audit Notes flags before trusting a skill.
+Full data: filter `../SKILLS-CATALOG.csv` where Category = `Testing-QA` (method: `../CLASSIFIER.md`). Security Grade is NOT RATED for Phase-1 owned rows (Batch-2 Grade-A rows excepted); check Audit Notes flags before trusting a skill.
 
 ## Subcategories
 
@@ -39,3 +38,9 @@ for all owned rows; check Audit Notes flags before trusting a skill.
 - **agent-qa-debug-fix** (`custom-skills/agent-qa-debug-fix`) — Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hidi…
 - **agent-qa-result-triage** (`custom-skills/agent-qa-result-triage`) — Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and act…
 - **agent-runtime-gateway-smoke-test** (`custom-skills/agent-runtime-gateway-smoke-test`) — Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then r…
+
+## Refresh 2026-12-30 (Batch 2)
+
+- Owned in this category: **638** of 5,894 total.
+- New Batch-2 Grade-A installs here: `caveman-review` (OWN-05881).
+- Discovery candidates (discipline C, first-seen search group): 333 deduped, 191 not owned, 14 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
