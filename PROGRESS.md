@@ -55,3 +55,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 - Candidates 301-400 (ranks 546-693) grade-checked sequentially, zero 429s: A 91 / B 1 / C 1 / F 1 / UNVERIFIED 6. Proposed install batch = 10 (6 core + 4 optional, Front-End-Checklist MIT + openinterpreter Apache-2.0), awaiting user approval. system_prompts_leaks provenance held (27, incl. Grade C prompt-injection-pattern), oh-my Sustainable Use License held (15), CLI-Anything runtime queue (24, Grade F adguardhome rejected), LinkedIn scraping do-not-install.
 
 - Batch 5 (2026-12-31): candidates 301-400 graded A91 B1 C1 F1 UNVERIFIED6; 10 installed text-only → 5,923 skills. Candidates grade-checked 400/2,971.
+
+## Batch 6 grade-check (2026-12-31)
+- Candidates 401-500 (ranks 694-846) grade-checked sequentially, zero 429s: A 90 / B 3 / D 1 / UNVERIFIED 6. Proposed install batch = 10 (2 core + 8 optional, DeepTutor/marketingskills/emilkowalski + K-Dense text-only), awaiting user approval. Pathway BSL + Twenty AGPL + CC BY-NC-SA held; Grade D Geo Database, Autoskill screen-capture, Opentrons robots, Agent Browser scrape do-not-install. Candidates grade-checked 500/2,971.
+
+## Batch 6 install complete (2026-12-31)
+- 10 installed text-only after user approval "Install all 10, one full commit"; counts 5,923 -> 5,933, zero overwrites, skill-search verified. Candidates grade-checked 500/2,971.

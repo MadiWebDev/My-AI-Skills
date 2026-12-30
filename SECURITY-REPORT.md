@@ -64,3 +64,7 @@ Remaining candidates stay NOT RATED until grade-checked; 41 UNVERIFIED across Ba
 ## Batch 5 (2026-12-31)
 
 Candidates 301-400 grade-checked: A91 B1 C1 F1 UNVERIFIED6. 10 Grade-A 100/100 installed text-only after explicit blocked-repo yes (thedaviddias/Front-End-Checklist MIT x9, openinterpreter/openinterpreter Apache-2.0 x1); agents/openai.yaml excluded, nothing executed. Grade F curl pipe-to-shell rejected; prompt-injection-pattern Grade C do-not-install.
+
+## Batch 6 (2026-12-31)
+
+Candidates 401-500 grade-checked: A90 B3 D1 UNVERIFIED6. 10 Grade-A installed text-only (DeepTutor Apache-2.0, marketingskills/emilkowalski/K-Dense MIT); scripts excluded (matchms, omero-integration, shap), eduhub.json excluded, nothing executed. Pathway BSL, Twenty AGPL, CC BY-NC-SA held; Grade D, screen-capture, lab-robot and scraping skills do-not-install.

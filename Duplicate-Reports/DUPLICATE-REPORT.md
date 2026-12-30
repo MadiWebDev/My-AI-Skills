@@ -98,3 +98,7 @@ Re-checked the 9 newly installed Batch-3 skills against the 5,894 prior owned na
 ## Batch 5 re-check (2026-12-31)
 
 10 new skills: 0 folder collisions vs 5,913 owned, before/after diff exactly 10 folders (5,913 → 5,923), zero overwrites.
+
+## Batch 6 re-check (2026-12-31)
+
+10 new skills: 0 folder collisions vs 5,923 owned, before/after diff exactly 10 folders (5,923 → 5,933), zero overwrites. K-Dense duplicate pairs in candidates were not proposed.

@@ -1,59 +1,63 @@
 # My AI Skills Library
 
-Your personal, searchable library of AI agent skills — built 2026-12-30; Phase 1 + Batches 2-3 grade-check/install pushed to GitHub.
+## What this repo is for
 
-## What this is, in plain words
+This is my personal AI skills library: one organized catalog of every skill I own and use with my AI agents, so I can find the right skill fast and know what is installed, what it does, and whether it is safe to use.
 
-You own **5,923 skills** installed locally (in `custom-skills/`). This library catalogues every one of them — name, category, description, duplicate status and security flags — so you can search and pick the right skill fast. It also records **2,971 new candidate skills** discovered from [skillsdirectory.com](https://www.skillsdirectory.com/) that you do not own yet, of which candidates 1-400 were grade-checked in Batches 2-5 and 44 Grade-A skills were installed text-only.
+Right now I own **5,933 installed skills**. This repo catalogues all of them — name, category, description, source, license, security grade and duplicate status — and keeps the reports, indexes and installer I need to manage them. The skill files themselves live in my local `custom-skills/` folder; this repo is the control center that tracks them.
 
-It does **not** copy the directory's 891,607 listings. Most of those are duplicates/forks of the same skills, and copying skill bodies wholesale would be a license and security problem. Instead: this repo holds the catalog, category indexes, installer and reports; a skill's actual files are installed on demand from its original repository, only after you confirm.
+It also tracks **2,971 candidate skills** I do not own yet. Candidates are checked in batches of 100 (500 checked so far): each one gets a verified security grade and license check, and only Grade-A, text-only skills with permissive licenses get installed, after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
 
-## Real numbers (Phase 1, verified from files)
+## How to use it
 
-| Count | Number | Meaning |
-|---|---|---|
-| Owned / installed | 5,923 | In `custom-skills/`, catalogued in `SKILLS-CATALOG.csv` |
-| Discovered (Batch 1) | 4,500 raw → 4,065 deduped | Top 100 of 45 searches across all disciplines A–O |
-| Already owned among discovered | 1,094 | Name match against your folders |
-| New candidates | 2,971 | In `DISCOVERY-BATCH-1.csv`; candidates 1-200 grade-checked, 24 installed |
-| Grade-checked (Batches 2-3) | 200 | A152 B12 C1 UNVERIFIED35 — see `GRADE-CHECK-TOP100.md`, `GRADE-CHECK-101-200.md` |
-| Security-approved | 24 | Grade A 100/100, installed text-only; rest NOT RATED until checked |
-| Downloaded | 24 | Batch-2/3 text-only copies; no scripts/hooks executed |
-| Rejected | 0 | Grade D/F policy exists; no grades verified yet |
-| Duplicate-flagged (owned) | 612 rows | See `Duplicate-Reports/DUPLICATE-REPORT.md` |
-| Manual-review queue | 319 owned + top candidates | See `MANUAL-REVIEW.md` |
+**Find a skill**
+- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 5,933 owned skills, 20 fields each. Filter by Category, Tags or Security Grade.
+- Browse `MASTER-SKILLS-INDEX.md` for counts by category, then open a category index (for example `Development/README.md` or `SEO/README.md`) to see what is in that area.
 
-Coverage honesty: Batch 1 is the top 100 results of 45 keyword searches out of 891,607 mostly-duplicate listings. It is a strong starting sample across every discipline — it is **not** the complete directory, and this library does not claim otherwise.
+**See what is ready or needs review**
+- `READY-TO-INSTALL.md` — what is already installed and ready to use.
+- `MANUAL-REVIEW.md` — skills flagged for a closer look before relying on them.
+- `SECURITY-REPORT.md` — security grades, audit policy and per-batch results.
+- `Duplicate-Reports/DUPLICATE-REPORT.md` — duplicate and overlap checks. Nothing is deleted without approval.
 
-## How to use it (Windows 11)
+**Install skills on Windows**
+- Use `Installation-Scripts/Windows/Install-Skills.ps1`. It has a menu and search/filter, shows the exact command and asks for confirmation before running anything, skips skills that already exist, and refuses unsafe grades.
+- Always run it with `-DryRun` first to preview what it would do.
 
-1. **Search what you own:** open `SKILLS-CATALOG.xlsx` (filter by Category/Name) or `MASTER-SKILLS-INDEX.md` for counts and category links. Each category folder (e.g. `SEO/`, `Development/`) has a `README.md` index.
-2. **See what's new:** `DISCOVERY-BATCH-1.md` (summary + top 30) and `DISCOVERY-BATCH-1.csv` (all 2,971 new candidates).
-3. **Install a new skill safely:** follow `INSTALLATION-GUIDE.md`. The menu installer is `Installation-Scripts/Windows/Install-Skills.ps1` — it shows the exact command and asks before running anything, refuses Grade F, and never installs everything automatically. First run: use `-DryRun`.
-4. **Check for updates:** `tools/update_check.py` re-queries the directory and writes a report; it never installs or replaces anything silently. See `tools/README-update.md`.
-5. **Before trusting a skill:** read `SECURITY-REPORT.md` and check `MANUAL-REVIEW.md`.
+**Use skills with other agents**
+- `AGENT-COMPATIBILITY.md` explains where skills go for Claude Code, Codex, Cursor and OpenCode, and what is still unverified.
+- `INSTALLATION-GUIDE.md` walks through installation step by step.
 
-## Key files
+**Keep the library updated**
+- `tools/update_check.py` only reports available updates — it never replaces a trusted skill silently.
+- `UPDATE-LOG.md` and `PROGRESS.md` record every batch: what was checked, installed, held or rejected, and why.
 
-- `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` — your 5,923 owned skills, 20 fields each
-- `MASTER-SKILLS-INDEX.md` — counts per category + discovery summary
-- `DISCOVERY-BATCH-1.csv` / `.md` — new candidates from skillsdirectory.com
-- `SECURITY-REPORT.md` — grade policy (A–F), heuristic scan results, quarantine rules
-- `Duplicate-Reports/DUPLICATE-REPORT.md` — duplicate groups among owned skills
-- `AGENT-COMPATIBILITY.md` — verified skill folders for Claude Code, Codex, Cursor, OpenCode, OpenClaw
-- `INSTALLATION-GUIDE.md` — Windows 11 install/uninstall/update guide
-- `READY-TO-INSTALL.md` / `MANUAL-REVIEW.md` — what's ready vs what needs review
-- `CLASSIFIER.md` — exactly how skills were categorised (transparent keyword rules)
-- `DECISIONS.md` / `PROGRESS.md` / `UPDATE-LOG.md` — architecture decisions and batch history
-- `tools/` — catalog builder, discovery and update-check scripts (Python, stdlib)
+## File map
 
-## Safety rules (always)
+| File / folder | What it is |
+|---|---|
+| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 5,933 owned skills |
+| `MASTER-SKILLS-INDEX.md` | Counts by category and library status |
+| Category folders (e.g. `AI-Agents/`, `Development/`, `SEO/`) | Index of owned skills in each category |
+| `DISCOVERY-BATCH-1.csv` | 2,971 candidate skills not yet owned, with grades where checked |
+| `Discovery/By-Category/` | The same candidates split by category |
+| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch |
+| `PROPOSED-INSTALL-BATCH-*.md` | Proposed install lists with reasons, core vs optional |
+| `READY-TO-INSTALL.md` | Installed and ready-to-use summary |
+| `MANUAL-REVIEW.md` | Review queues |
+| `SECURITY-REPORT.md` | Security audit policy and results |
+| `Duplicate-Reports/` | Duplicate detection reports |
+| `AGENT-COMPATIBILITY.md` | Per-agent install paths and compatibility |
+| `INSTALLATION-GUIDE.md` | Step-by-step installation guide |
+| `Installation-Scripts/Windows/` | Windows PowerShell installer (run `-DryRun` first) |
+| `tools/` | Catalog builder, discovery and update-check automation |
+| `UPDATE-LOG.md` / `PROGRESS.md` | Batch history and current progress |
+| `DECISIONS.md` / `CLASSIFIER.md` | Design decisions and category classifier rules |
 
-- Never run a downloaded skill's scripts automatically; read them first.
-- Never give a skill API keys, passwords or private files.
-- Grade D = do not install by default. Grade F = reject. NOT RATED = extra confirmation + manual review.
-- Installs happen one at a time, after confirmation, from the original repository.
+## Rules this library follows
 
-## Batch status
-
-Batches 2-5 done: candidates 1-400 grade-checked, 44 Grade-A skills installed text-only (5,879 → 5,923). Next: grade-check candidates 401-500, manual-inspect queues, re-check unverified. See `PROGRESS.md`.
+- Text-only installs: skill instructions and references only — no scripts, hooks or MCP servers copied or run.
+- Skip anything already installed; never overwrite an existing skill.
+- No API keys, sign-ups or spending as part of installing a skill.
+- Unverified stays unverified: grades, licenses and counts are only recorded when actually checked.
+- One full commit per batch, after verification.

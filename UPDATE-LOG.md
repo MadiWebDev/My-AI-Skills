@@ -55,3 +55,14 @@
 - Outputs: GRADE-CHECK-301-400.csv/.md, PROPOSED-INSTALL-BATCH-5.md. Nothing installed or pushed.
 
 - 2026-12-31: Batch 5 install complete — 10 Grade-A skills text-only (5,913 → 5,923) after explicit blocked-repo yes; catalog 5,923 rows; one-full-commit push prepared.
+
+## 2026-12-31 — Grade-check 401-500 (Batch 6 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 694-846) from public skillsdirectory pages, fetched sequentially: A 90, B 3, C 0, D 1, F 0, UNVERIFIED 6 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (2 core + 8 optional, MIT/Apache-2.0, text-only), manual-inspection 41 (bundled-script science, text-only overlap incl. Transformers vs owned Hugging Face family, Grade B 752/762, Chinese RAG/memory notes), hold 39 (Pathway BSL 3, Twenty AGPL 1, CC BY-NC-SA 1, paid keys/credentials, repo-internal workflows, K-Dense duplicate pairs, BMAD Acme fixtures), do-not-install 4 (Grade D Geo Database, Autoskill screen-capture, Opentrons lab robots, Agent Browser scrape/login), unverified-hold 6.
+- Concentration: 62/100 from the two K-Dense scientific repos, which now resolve to the same GitHub repo (duplicate GeoPandas/Latex Posters/Neuropixels pairs; none proposed). Proposed list not padded with scientific duplicates.
+- DISCOVERY-BATCH-1.csv updated for 94 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade6.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-401-500.csv/.md, PROPOSED-INSTALL-BATCH-6.md. Nothing installed or pushed.
+
+## 2026-12-31 — Batch 6 install complete
+- 10 Grade-A skills installed text-only (5,923 → 5,933): deep-study-starter, content-to-skill, ui-research, dask, aeon, cellxgene-census, matchms, omero-integration, scikit-bio, shap. Scripts/config excluded, nothing executed, zero overwrites, skill-search verified.
+- Catalog 5,933 rows; README rewritten per user instruction (purpose + how to use only).
