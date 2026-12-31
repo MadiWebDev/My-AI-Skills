@@ -3,7 +3,7 @@
 Skills whose original source, license, or security grade has not been
 verified. Nothing is moved here; this folder documents the state.
 
-- Owned skills catalogued: **6,054** (5,879 Phase-1 NOT RATED + 163 Batch 2-17 Grade A).
+- Owned skills catalogued: **6,064** (5,879 Phase-1 NOT RATED + 183 Batch 2-19 Grade A + 2 reconciled local).
 - Owned rows with no frontmatter source: **3810**
   (Verification Status = `Installed-local (source unverified)`).
 - Owned rows with UNVERIFIED license: **1841**.
