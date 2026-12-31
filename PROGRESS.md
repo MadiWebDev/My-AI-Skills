@@ -112,3 +112,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 14 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 6,002 -> 6,012, zero overwrites, skill-search verified. Candidates grade-checked 1,300/2,971.
+
+## Batch 15 grade-check (2026-12-31)
+- Candidates 1301-1400 (ranks 2264-2371) grade-checked sequentially, zero 429/500s: A 82 / B 5 / F 1 / UNVERIFIED 12. Proposed install batch = 10 (6 core + 4 optional, MIT/Apache-2.0 text-only), awaiting user approval. Critical-finding, Grade F pipe-to-shell, offensive red-team and scraping skills do-not-install (16); CC BY-NC/CC BY-SA/GPL/BSL/vendored license-held. Candidates grade-checked 1,400/2,971.
+
+## Batch 15 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 6,012 -> 6,022, zero overwrites, skill-search verified. Candidates grade-checked 1,400/2,971.

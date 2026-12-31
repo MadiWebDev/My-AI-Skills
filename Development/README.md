@@ -53,6 +53,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Development` (method
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **948** of 6,012 total.
+- Owned in this category: **948** of 6,022 total.
 - New Batch-3 Grade-A installs here: `od-code-migration` (OWN-05895), `od-nextjs-export` (OWN-05896), `od-react-export` (OWN-05897).
 - New Batch-4 Grade-A installs here: `adr-review` (OWN-05909).

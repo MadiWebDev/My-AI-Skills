@@ -33,6 +33,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Education` (method: 
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **17** of 6,012 total.
+- Owned in this category: **17** of 6,022 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `build-project` (OWN-05910), `course-guide` (OWN-05911).

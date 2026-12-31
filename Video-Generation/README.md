@@ -51,5 +51,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Video-Generation` (m
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **163** of 6,012 total.
+- Owned in this category: **163** of 6,022 total.
 - New Batch-3 Grade-A installs here: `swiss-user-research-video-template` (OWN-05901).

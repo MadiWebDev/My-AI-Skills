@@ -160,3 +160,15 @@
 ## 2026-12-31 — Batch 14 install complete
 - 10 Grade-A skills installed text-only (6,002 → 6,012): yt-chapters, yt-package, yt-retention (Jakeschincariol/youtube-agent-skill, MIT), atlas-postgres, atlas-clickhouse (ariga/atlas, Apache-2.0), memory-rag-poisoning-detection, owasp-asi (Tencent/AI-Infra-Guard, Apache-2.0), logo-design (kaankiziltug/logo-design-skill, MIT; references/templates text only), character-refs (eternityspring/shuohao-skills, Apache-2.0), design-tokens (BuilderIO/agent-native, MIT). Excluded 1,456 script/asset/media files; repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,012/1,300.
 - Catalog 6,012 rows; candidates grade-checked 1,300/2,971.
+
+## 2026-12-31 — Grade-check 1301-1400 (Batch 15 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 2264-2371) from public skillsdirectory pages, fetched sequentially in two halves: A 82, B 5, F 1, UNVERIFIED 12 (zero 429/500s; 29 title-grade-only rows, score/date blank).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only install), manual-inspection 24 (Seedance/Feast/SenseNova sub-skill and router overlaps), hold 40 (CC BY-NC/CC BY-SA/GPL-3.0/BSL/mixed/vendored license-held, paid MCP/API keys, account/repo-internal), do-not-install 16 (critical-finding credential-exfiltration and remote-script skills, Grade F pipe-to-shell installer, offensive LLM red-team, browser-act scraping set, logged-in capture, watermark oracles), unverified-hold 10.
+- Licenses verified for all 27 source repos: MIT x16, Apache-2.0 x5, CC BY-NC/CC BY-SA/GPL-3.0/BSL 1.1/fleet-mixed/internet-court-vendored/tech-leads-club CC-BY held.
+- DISCOVERY-BATCH-1.csv updated for 88 verified rows; row count unchanged; backup DISCOVERY-BATCH-1.pre-grade15.csv kept local (gitignored).
+- README counts updated: 6,012 installed / 1,400 checked / 1,571 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1301-1400.csv/.md, PROPOSED-INSTALL-BATCH-15.md. Nothing installed or pushed. Candidates grade-checked 1,400/2,971.
+
+## 2026-12-31 — Batch 15 install complete
+- 10 Grade-A skills installed text-only (6,012 → 6,022): omh-finance-analysis (rlaope/oh-my-hermes, MIT), technology-selection, dump-collect (dotnet/skills, MIT), generate2dsprite (0x0funky/agent-sprite-forge, MIT), get-prompt-from-image (wuyoscar/GPT-Image2-Skill, MIT), missing-value-handling, outlier-coloring (OpenSenseNova/SenseNova-Skills, MIT), verify-security (fengshao1227/ccg-workflow, MIT, defensive), feast-user-guide (feast-dev/feast, Apache-2.0), publication-chart-skill (Galaxy-Dawn/claude-scholar, MIT). Excluded 33 script/agents files; repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,022/1,400.
+- Catalog 6,022 rows; candidates grade-checked 1,400/2,971.

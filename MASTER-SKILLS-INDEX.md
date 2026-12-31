@@ -2,31 +2,31 @@
 
 Generated 2026-12-30 (Phase 1); refreshed 2026-12-30 after Batch 3 install. Full searchable data: `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` (owned) and `DISCOVERY-BATCH-1.csv` (candidates).
 
-## Owned skills by category — 6,012 total
+## Owned skills by category — 6,022 total
 
 Classifier: transparent keyword scoring, documented in `CLASSIFIER.md`. Single-category assignment; 495 (8.4%) landed in Other/Unclassified.
 
 | Category | Count | Index |
 |---|---|---|
-| AI-Agents | 1,618 | [AI-Agents/README.md](AI-Agents/README.md) |
+| AI-Agents | 1,620 | [AI-Agents/README.md](AI-Agents/README.md) |
 | Development | 948 | [Development/README.md](Development/README.md) |
 | Other (incl. 495 Unclassified, 3D-Design 85, Finance 41, Productivity 38, Healthcare 32) | 717 | [Other/README.md](Other/README.md) |
 | Testing-QA | 650 | [Testing-QA/README.md](Testing-QA/README.md) |
-| Business | 302 | [Business/README.md](Business/README.md) |
-| DevOps | 279 | [DevOps/README.md](DevOps/README.md) |
+| Business | 303 | [Business/README.md](Business/README.md) |
+| DevOps | 280 | [DevOps/README.md](DevOps/README.md) |
 | Marketing | 217 | [Marketing/README.md](Marketing/README.md) |
 | UI-UX | 209 | [UI-UX/README.md](UI-UX/README.md) |
-| Security | 209 | [Security/README.md](Security/README.md) |
+| Security | 210 | [Security/README.md](Security/README.md) |
 | SEO | 170 | [SEO/README.md](SEO/README.md) |
 | Video-Generation | 163 | [Video-Generation/README.md](Video-Generation/README.md) |
-| Analytics | 163 | [Analytics/README.md](Analytics/README.md) |
+| Analytics | 165 | [Analytics/README.md](Analytics/README.md) |
 | Documentation | 124 | [Documentation/README.md](Documentation/README.md) |
 | Databases | 79 | [Databases/README.md](Databases/README.md) |
-| Research | 65 | [Research/README.md](Research/README.md) |
-| Image-Generation | 58 | [Image-Generation/README.md](Image-Generation/README.md) |
+| Research | 66 | [Research/README.md](Research/README.md) |
+| Image-Generation | 60 | [Image-Generation/README.md](Image-Generation/README.md) |
 | Blockchain-Web3 | 24 | [Blockchain-Web3/README.md](Blockchain-Web3/README.md) |
 | Education | 17 | [Education/README.md](Education/README.md) |
-| **Total** | **6,012** | |
+| **Total** | **6,022** | |
 
 All owned rows: Installation Status = Installed (Muse), Local Folder = `custom-skills/<folder>`. Security Grade = NOT RATED except the 15 Batch-2 + 9 Batch-3 installs (Grade A 100/100, grade-checked 2026-12-30). 2,069 rows carry a frontmatter source repo (labelled unverified live); license UNVERIFIED on 1,841 rows. Nothing was invented to fill gaps.
 
@@ -52,8 +52,8 @@ Warnings that matter: registry "stars" are repository-level and sometimes implau
 
 - Duplicate-flagged owned rows: 612 (name 70 rows/35 groups · description 8/4 · templated-content 563/55); Unique: 5,267. Nothing deleted. See `Duplicate-Reports/DUPLICATE-REPORT.md`.
 - Review-High (heuristic): 319 owned → `MANUAL-REVIEW.md`, `Quarantined/README.md`.
-- Ready: 6,012 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 Grade-A) → `READY-TO-INSTALL.md`.
+- Ready: 6,022 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15 Grade-A) → `READY-TO-INSTALL.md`.
 
 ## Separate counts (never merged)
 
-Discovered 4,065 deduped · Verified 1,151 grade-checked (Batches 2-14) · Downloaded 133 text-only (Batches 2-14) · Security-approved 133 Grade-A · Installed 6,012 (5,879 pre-existing + 15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14; culture-index removed upstream, not installed) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).
+Discovered 4,065 deduped · Verified 1,239 grade-checked (Batches 2-15) · Downloaded 143 text-only (Batches 2-15) · Security-approved 143 Grade-A · Installed 6,022 (5,879 pre-existing + 15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15; culture-index removed upstream, not installed) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).
