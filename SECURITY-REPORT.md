@@ -80,3 +80,7 @@ Candidates 601-700 grade-checked: A79 B4 C1 UNVERIFIED16. 10 proposed Grade-A (9
 ## Batch 9 (2026-12-31)
 
 Candidates 701-800 grade-checked: A57 B9 C1 D2 F2 UNVERIFIED29. 10 proposed Grade-A 100/100 installed text-only after explicit blocked-repo yes for mukul975/Anthropic-Cybersecurity-Skills @80a9124 (Apache-2.0, defensive only; 10 scripts/*.py excluded), plus freestylefly/awesome-gpt-image-2 @1622bb6 and davila7/claude-code-templates @b104e86 (MIT; bin/install.mjs, package.json, agents/openai.yaml and PNG asset excluded); no hooks/MCP/executables/keys, nothing executed. Grade D/F critical-finding, offensive exploitation/testing and scraping skills do-not-install despite any A grades.
+
+## Batch 10 (2026-12-31)
+
+Candidates 801-900 grade-checked: A74 B7 C3 D2 F1 UNVERIFIED13. 10 proposed Grade-A (9 at 100/100, deslop title-only) installed text-only (davila7/claude-code-templates, abiosoft/colima @49dfe87, alirezarezvani/claude-skills @40b19f3, every-app/open-seo, gastownhall/beads; all MIT; 19 script/asset/agent files excluded incl. scripts/*.py, assets/*.mjs/js, crd_template.yaml, reconcile_skeleton.go, agents/openai.yaml); no hooks/MCP/executables/keys, nothing executed. Offensive red-team, Grade F/D/C critical-finding, browser-automation and license-held skills do-not-install.

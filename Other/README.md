@@ -52,5 +52,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Other` (method: `../
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **717** of 5,962 total.
+- Owned in this category: **717** of 5,972 total.
 - New Batch-3 Grade-A installs here: none.

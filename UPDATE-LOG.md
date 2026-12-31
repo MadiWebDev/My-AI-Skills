@@ -98,3 +98,14 @@
 ## 2026-12-31 — Batch 9 install complete
 - 10 Grade-A 100/100 skills installed text-only (5,952 → 5,962): analyzing-apt-group-with-mitre-navigator, detecting-anomalies-in-industrial-control-systems, detecting-compromised-cloud-credentials, hunting-for-living-off-the-cloud-techniques, performing-network-packet-capture-analysis, performing-nist-csf-maturity-assessment, securing-serverless-functions (mukul975/Anthropic-Cybersecurity-Skills @80a9124, Apache-2.0); gpt-image-2-style-library (freestylefly/awesome-gpt-image-2 @1622bb6, MIT); excel-analysis, otif-analysis (davila7/claude-code-templates @b104e86, MIT). Explicit blocked-repo yes given for mukul975. Excluded 14 files (10 scripts/*.py, agents/openai.yaml, PNG asset, bin/install.mjs, package.json); no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified.
 - Catalog 5,962 rows; candidates grade-checked 800/2,971.
+
+## 2026-12-31 — Grade-check 801-900 (Batch 10 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 1708-1827) from public skillsdirectory pages, fetched sequentially: A 74, B 7, C 3, D 2, F 1, UNVERIFIED 13 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, MIT, text-only install), manual-inspection 32 (overlap/router/persona/title-only/script-bundled), hold 20 (paid keys/account actions, repo-internal gbrain/open-seo/sim/FastGPT, license-held FastGPT conditions + cmux GPL/BUSL + CC-BY-4.0 note), do-not-install 25 (Grade F/C/D critical findings, critical-finding Grade B credential-exfiltration/remote-script, curl install.sh deploy, browser automation, offensive Decepticon red-team set), unverified-hold 13 (incl. offensive/scraping 1754/1817/1820/1824).
+- Licenses verified for all 22 source repos: MIT x13, Apache-2.0 x6, FastGPT Apache-2.0+additional conditions held, cmux GPL-3.0-or-later/BUSL-1.1 held.
+- DISCOVERY-BATCH-1.csv updated for 87 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade10.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-801-900.csv/.md, PROPOSED-INSTALL-BATCH-10.md. Nothing installed or pushed. Candidates grade-checked 900/2,971.
+
+## 2026-12-31 — Batch 10 install complete
+- 10 Grade-A skills installed text-only (5,962 → 5,972): rag-milvus (davila7/claude-code-templates, MIT), colima (abiosoft/colima @49dfe87, MIT), design-qa, fda-consultant-specialist, kubernetes-operator, memory-engineering, marketing-context, pw-review (alirezarezvani/claude-skills @40b19f3, MIT), deslop (every-app/open-seo, MIT, Grade A title-only), beads (gastownhall/beads, MIT). Excluded 19 files (scripts/*.py, assets/*.mjs/js, crd_template.yaml, reconcile_skeleton.go, agents/openai.yaml); repo-root LICENSE added where absent; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified.
+- Catalog 5,972 rows; candidates grade-checked 900/2,971.

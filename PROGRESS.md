@@ -79,3 +79,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 9 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval incl. explicit blocked-repo yes (mukul975/Anthropic-Cybersecurity-Skills); counts 5,952 -> 5,962, zero overwrites, skill-search verified. Candidates grade-checked 800/2,971.
+
+## Batch 10 grade-check (2026-12-31)
+- Candidates 801-900 (ranks 1708-1827) grade-checked sequentially, zero 429s: A 74 / B 7 / C 3 / D 2 / F 1 / UNVERIFIED 13. Proposed install batch = 10 (6 core + 4 optional, MIT text-only), awaiting user approval. Offensive Decepticon set, browser automation, scraping and critical-finding skills do-not-install (25); FastGPT conditions + cmux GPL/BUSL license-held. Candidates grade-checked 900/2,971.
+
+## Batch 10 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 5,962 -> 5,972, zero overwrites, skill-search verified. Candidates grade-checked 900/2,971.

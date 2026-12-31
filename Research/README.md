@@ -45,6 +45,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Research` (method: `
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **62** of 5,962 total.
+- Owned in this category: **62** of 5,972 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `research-synthesize` (OWN-05906).
