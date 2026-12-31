@@ -184,3 +184,15 @@
 ## 2026-12-31 — Batch 16 install complete (10 Grade-A, text-only)
 - 10 Grade-A 100/100 skills installed text-only (6,022 → 6,032): skill-hook-generator (ZJU-REAL/Easel, Apache-2.0), build-with-tinybase (tinyplex/tinybase, MIT), gemini-carousel, gemini-infographic (charlie947/social-media-skills, MIT), authentication-patterns, test-suite-architect (zebbern/claude-code-guide, MIT), luban-schema-design, luban-validator (focus-creative-games/luban, MIT), mirrord-kafka, mirrord-temporal (metalbear-co/mirrord, MIT). Excluded 3 script/agents files; repo-root LICENSE added to each; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,032/1,500 + MIT license scope line.
 - Catalog 6,032 rows; candidates grade-checked 1,500/2,971.
+
+## 2026-12-31 — Grade-check 1501-1600 (Batch 17 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 2479-2592) from public skillsdirectory pages, fetched sequentially: A 90, B 8, C 1, F 1 (zero 429/500s; all 100 verified, scores/dates shown).
+- Verdicts: approve 10 (6 core + 4 optional, all A 100/100, MIT/Apache-2.0, text-only install), manual-inspection 29 (REA prompt pack overlapping owned REA skills, medium/high findings, overlaps), hold 44 (AGPL-3.0 x31 rows, one no-license repo, account/repo-internal), do-not-install 17 (Grade F keychain/startup-script, Grade C keychain, B-grade critical credential-exfiltration/sensitive-directory/pipe-to-shell, offensive post-exploitation/adversary-technique/cracking/kernel-exploitation, VLESS proxy deployment).
+- Licenses verified for all 24 source repos: MIT x10, Apache-2.0 x8, AGPL-3.0 x5 repos, cursor/community-plugins no LICENSE (UNVERIFIED).
+- DISCOVERY-BATCH-1.csv updated for 100 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade17.csv kept local (gitignored).
+- README counts updated: 6,032 installed / 1,600 checked / 1,371 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1501-1600.csv/.md, PROPOSED-INSTALL-BATCH-17.md. Nothing installed or pushed. Candidates grade-checked 1,600/2,971.
+
+## 2026-12-31 — Batch 17 install complete (10 Grade-A, text-only)
+- 10 Grade-A 100/100 skills installed text-only (6,032 → 6,042): seedance-prompt-en (dexhunter/seedance2-skill, MIT), ecommerce-seo, keyword-research (nowork-studio/notfair-plugin, MIT), anywhere-ui (anywhere-labs/Agents-Anywhere, Apache-2.0), golang-database (samber/cc-skills-golang, MIT), security-reviewer (foryourhealth111-pixel/Vibe-Skills, Apache-2.0), rtx-remix-modding, nemotron-voice-agent-builder (NVIDIA/skills, Apache-2.0), seventhfeed (davepoon/buildwithclaude, MIT), skill-forge (sanyuan0704/sanyuan-skills, MIT). 64 text/reference/license files installed; scripts/evals/benchmark/signature/assets excluded; repo-root LICENSE added to each; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,042/1,600, zero skillsdirectory mentions, MIT LICENSE kept.
+- Catalog 6,042 rows; candidates grade-checked 1,600/2,971.

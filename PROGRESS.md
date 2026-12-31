@@ -124,3 +124,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 16 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 6,022 -> 6,032, zero overwrites, skill-search verified. Candidates grade-checked 1,500/2,971.
+
+## Batch 17 grade-check (2026-12-31)
+- Candidates 1501-1600 (ranks 2479-2592) grade-checked sequentially, zero 429/500s: A 90 / B 8 / C 1 / F 1. Proposed install batch = 10 (6 core + 4 optional, all A 100/100, MIT/Apache-2.0 text-only), awaiting user approval. Grade F/C keychain, B critical-finding and offensive skills do-not-install (17); AGPL-3.0/no-license held (31 rows). Candidates grade-checked 1,600/2,971.
+
+## Batch 17 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 6,032 -> 6,042, zero overwrites, skill-search verified. Candidates grade-checked 1,600/2,971.
