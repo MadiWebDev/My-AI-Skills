@@ -44,5 +44,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Blockchain-Web3` (me
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **24** of 5,982 total.
+- Owned in this category: **24** of 5,992 total.
 - New Batch-3 Grade-A installs here: none.

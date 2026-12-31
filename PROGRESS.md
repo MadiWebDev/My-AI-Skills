@@ -94,3 +94,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## README full refresh (2026-12-31)
 - README.md rewritten for Skills-center: at-a-glance counts, verified 18-category table (sum 5,982), how-to-use, file map, rules. Zero skillsdirectory mentions. Installed 5,982; candidates grade-checked 1,000/2,971.
+
+## Batch 12 grade-check (2026-12-31)
+- Candidates 1001-1100 (ranks 1934-2044) grade-checked sequentially, zero 429s: A 95 / B 4 / D 1 / UNVERIFIED 0. Proposed install batch = 10 (6 core + 4 optional, MIT/Apache-2.0 text-only), awaiting user approval. Browser automation/login, yt-dlp/download, enrichment and critical-finding skills do-not-install (16); Elastic-2.0/PolyForm/CC BY-NC-SA license-held. Candidates grade-checked 1,100/2,971.
+
+## Batch 12 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 5,982 -> 5,992, zero overwrites, skill-search verified. Candidates grade-checked 1,100/2,971.

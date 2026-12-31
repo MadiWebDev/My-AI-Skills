@@ -124,3 +124,15 @@
 
 ## 2026-12-31 — README full refresh
 - User asked again to update the README after the Skills-center title/count update. Rewrote README.md: title Skills-center, at-a-glance counts (5,982 installed, 18 categories, 2,971 candidates, 1,000 grade-checked, 1,971 remaining), full category table verified against SKILLS-CATALOG.csv (5,982 rows, 20 fields, category sum 5,982), how-to-use (find a skill, ready/review, Windows installer -DryRun first and not yet Windows-tested, other agents with OpenClaw UNVERIFIED, batch updates), file map, and library rules. Zero skillsdirectory mentions, no old repo name, no invented claims. Counts verified from disk (5,982 custom-skill folders) and catalog before writing.
+
+## 2026-12-31 — Grade-check 1001-1100 (Batch 12 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 1934-2044) from public skillsdirectory pages, fetched sequentially: A 95, B 4, D 1, UNVERIFIED 0 (zero 429s).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only install), manual-inspection 44 (generic expert/office overlap), hold 30 (Elastic-2.0/PolyForm Noncommercial/CC BY-NC-SA license-held, paid keys/account/deploy, repo-internal), do-not-install 16 (critical-finding B/D, browser automation/login, yt-dlp clipping, YouTube login/upload, subtitle downloading, contact-data enrichment).
+- Licenses verified for all 35 source repos: MIT x22, Apache-2.0 x10, Elastic-2.0/PolyForm/CC BY-NC-SA held. No AGPL/GPL holds.
+- DISCOVERY-BATCH-1.csv updated for 100 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade12.csv kept local (gitignored).
+- README counts updated: 5,982 installed / 1,100 checked / 1,871 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1001-1100.csv/.md, PROPOSED-INSTALL-BATCH-12.md. Nothing installed or pushed. Candidates grade-checked 1,100/2,971.
+
+## 2026-12-31 — Batch 12 install complete
+- 10 Grade-A 100/100 skills installed text-only (5,982 → 5,992): biascheck (danielmiessler/LifeOS, MIT), retrieval-diagnostics (muratcankoylan/Agent-Skills-for-Context-Engineering, MIT), scalar-mock-server (scalar/scalar, MIT), data-cleaning, kpi-dashboard (genspark-ai/genoffice, Apache-2.0), directing-stickman-videos (doorlessai/stickman-video-director, MIT; SKILL.md + references + example text only), product-business-analysis, validate-data (XiaomiMiMo/MiMo-Code, MIT), ig-repurpose (Jakeschincariol/instagram-agent-skill, MIT), nuxt-expert (Jeffallan/claude-skills, MIT). Excluded 2,828 files (scripts, agents/openai.yaml, stickman assets/scripts/tests/package/media); repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 5,992/1,100.
+- Catalog 5,992 rows; candidates grade-checked 1,100/2,971.
