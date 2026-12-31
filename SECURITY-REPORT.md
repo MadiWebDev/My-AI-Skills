@@ -76,3 +76,7 @@ Candidates 501-600 grade-checked: A84 UNVERIFIED16. 9 of 10 proposed Grade-A 100
 ## Batch 8 (2026-12-31)
 
 Candidates 601-700 grade-checked: A79 B4 C1 UNVERIFIED16. 10 proposed Grade-A (9 at 100/100, agent-owasp-compliance 96/100 defensive) installed text-only after explicit blocked-repo yes for github/awesome-copilot (plus anthropics/financial-services Apache-2.0, Yeachan-Heo/oh-my-claudecode MIT); no scripts/hooks/MCP/executables/package installs, nothing executed. Critical-finding Grade B/C credential-exfiltration skills (1526, 1574), browser automation, scraping and offensive/red-team skills do-not-install.
+
+## Batch 9 (2026-12-31)
+
+Candidates 701-800 grade-checked: A57 B9 C1 D2 F2 UNVERIFIED29. 10 proposed Grade-A 100/100 installed text-only after explicit blocked-repo yes for mukul975/Anthropic-Cybersecurity-Skills @80a9124 (Apache-2.0, defensive only; 10 scripts/*.py excluded), plus freestylefly/awesome-gpt-image-2 @1622bb6 and davila7/claude-code-templates @b104e86 (MIT; bin/install.mjs, package.json, agents/openai.yaml and PNG asset excluded); no hooks/MCP/executables/keys, nothing executed. Grade D/F critical-finding, offensive exploitation/testing and scraping skills do-not-install despite any A grades.

@@ -73,3 +73,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 8 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval incl. explicit blocked-repo yes (github/awesome-copilot); counts 5,942 -> 5,952, zero overwrites, skill-search verified. Candidates grade-checked 700/2,971.
+
+## Batch 9 grade-check (2026-12-31)
+- Candidates 701-800 (ranks 1581-1707) grade-checked sequentially, zero 429s: A 57 / B 9 / C 1 / D 2 / F 2 / UNVERIFIED 29. Proposed install batch = 10 (6 core + 4 optional, Apache-2.0/MIT text-only), awaiting user approval. Cybersecurity-heavy batch (mukul975 78); offensive/scraping and Grade D/F critical-finding skills do-not-install (16). Candidates grade-checked 800/2,971.
+
+## Batch 9 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval incl. explicit blocked-repo yes (mukul975/Anthropic-Cybersecurity-Skills); counts 5,952 -> 5,962, zero overwrites, skill-search verified. Candidates grade-checked 800/2,971.

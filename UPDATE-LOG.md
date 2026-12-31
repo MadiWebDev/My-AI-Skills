@@ -87,3 +87,14 @@
 ## 2026-12-31 — Batch 8 install complete
 - 10 Grade-A skills installed text-only (5,942 → 5,952): ios-testing-debugging, java-debugging, qdrant-monitoring, react-container-presentation-component, sql-code-review, qdrant-deployment-options, agent-owasp-compliance (A 96/100), migrating-oracle-to-postgres-stored-procedures (github/awesome-copilot @ae3bbb4, MIT), clean-data-xls (anthropics/financial-services, Apache-2.0), typescript-best-practices (Yeachan-Heo/oh-my-claudecode, MIT). Explicit blocked-repo yes given for awesome-copilot. No scripts/hooks/MCP/executables/package installs, nothing executed, zero overwrites, skill-search verified.
 - Catalog 5,952 rows; candidates grade-checked 700/2,971.
+
+## 2026-12-31 — Grade-check 701-800 (Batch 9 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 1581-1707) from public skillsdirectory pages, fetched sequentially: A 57, B 9, C 1, D 2, F 2, UNVERIFIED 29 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, Apache-2.0/MIT, text-only install), manual-inspection 22 (defensive script-bundled/overlap, Grade B critical-pattern/title-only), hold 23 (paid keys/account actions, repo-internal Medusa, niche OT), do-not-install 16 (Grade D/F critical findings 1582/1599/1618/1655, scraping 1679/1682/1686, offensive exploitation/testing), unverified-hold 29 (incl. offensive 1583/1606).
+- Licenses verified for all 5 source repos: Apache-2.0 (mukul975), MIT (davila7, freestylefly, AgriciDaniel), MIT core/enterprise-separate (medusa); no license holds this batch.
+- DISCOVERY-BATCH-1.csv updated for 71 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade9.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-701-800.csv/.md, PROPOSED-INSTALL-BATCH-9.md. Nothing installed or pushed. Candidates grade-checked 800/2,971.
+
+## 2026-12-31 — Batch 9 install complete
+- 10 Grade-A 100/100 skills installed text-only (5,952 → 5,962): analyzing-apt-group-with-mitre-navigator, detecting-anomalies-in-industrial-control-systems, detecting-compromised-cloud-credentials, hunting-for-living-off-the-cloud-techniques, performing-network-packet-capture-analysis, performing-nist-csf-maturity-assessment, securing-serverless-functions (mukul975/Anthropic-Cybersecurity-Skills @80a9124, Apache-2.0); gpt-image-2-style-library (freestylefly/awesome-gpt-image-2 @1622bb6, MIT); excel-analysis, otif-analysis (davila7/claude-code-templates @b104e86, MIT). Explicit blocked-repo yes given for mukul975. Excluded 14 files (10 scripts/*.py, agents/openai.yaml, PNG asset, bin/install.mjs, package.json); no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified.
+- Catalog 5,962 rows; candidates grade-checked 800/2,971.

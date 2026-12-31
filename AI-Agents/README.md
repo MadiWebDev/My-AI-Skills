@@ -51,6 +51,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `AI-Agents` (method: 
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **1,614** of 5,952 total.
+- Owned in this category: **1,614** of 5,962 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `learn-mcp` (OWN-05912).
