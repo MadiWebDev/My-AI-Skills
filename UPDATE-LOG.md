@@ -66,3 +66,13 @@
 ## 2026-12-31 — Batch 6 install complete
 - 10 Grade-A skills installed text-only (5,923 → 5,933): deep-study-starter, content-to-skill, ui-research, dask, aeon, cellxgene-census, matchms, omero-integration, scikit-bio, shap. Scripts/config excluded, nothing executed, zero overwrites, skill-search verified.
 - Catalog 5,933 rows; README rewritten per user instruction (purpose + how to use only).
+
+## 2026-12-31 — Grade-check 501-600 (Batch 7 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 847-1464) from public skillsdirectory pages, fetched sequentially: A 84, B 0, C 0, D 0, F 0, UNVERIFIED 16 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, MIT, text-only), manual-inspection 19, hold 51 (cherry-studio AGPL-3.0 5, GitNexus PolyForm Noncommercial 2, serverless custom agreement 3, sentry FSL-1.1 2, chatbox GPL-3.0 1, BMAD framework 5, repo-internal workflows, paid keys/AWS), do-not-install 4 (Electron agent-browser automation, Citrel hosted URL reader, social-media scraping, Yahoo scraping), unverified-hold 16 (incl. CTF/offensive 1403).
+- DISCOVERY-BATCH-1.csv updated for 84 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade7.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-501-600.csv/.md, PROPOSED-INSTALL-BATCH-7.md. Nothing installed or pushed. Candidates grade-checked 600/2,971.
+
+## 2026-12-31 — Batch 7 install complete (9 of 10)
+- 9 Grade-A 100/100 skills installed text-only (5,933 → 5,942): batch-files, chromium-tab-visibility, efcore-d2-db-diagram, code-exemplars-blueprint-generator (github/awesome-copilot @ae3bbb4, MIT), claude-defender, 2d-games (sickn33/agentic-awesome-skills @f63ddc6, MIT), ai-debt-detector, connectivity-triage, team-communication-protocols (wshobson/agents @6bd8827, MIT). Explicit blocked-repo yes given for awesome-copilot and wshobson/agents. No scripts/hooks/MCP/executables (batch-files .txt templates only), nothing executed, zero overwrites, skill-search verified.
+- culture-index removed upstream — not installed, no substitute. Catalog 5,942 rows; candidates grade-checked 600/2,971.

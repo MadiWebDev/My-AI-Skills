@@ -61,3 +61,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 6 install complete (2026-12-31)
 - 10 installed text-only after user approval "Install all 10, one full commit"; counts 5,923 -> 5,933, zero overwrites, skill-search verified. Candidates grade-checked 500/2,971.
+
+## Batch 7 grade-check (2026-12-31)
+- Candidates 501-600 (ranks 847-1464) grade-checked sequentially, zero 429s: A 84 / UNVERIFIED 16. Proposed install batch = 10 (6 core + 4 optional, MIT text-only), awaiting user approval. cherry-studio AGPL + GitNexus PolyForm-NC + serverless custom + sentry FSL + chatbox GPL held; scraping/automation do-not-install (4). Candidates grade-checked 600/2,971.
+
+## Batch 7 install complete (2026-12-31)
+- 9 of 10 installed text-only after user approvals incl. explicit blocked-repo yes (github/awesome-copilot, wshobson/agents); counts 5,933 -> 5,942, zero overwrites, skill-search verified. culture-index removed upstream, skipped, no substitute. Candidates grade-checked 600/2,971.

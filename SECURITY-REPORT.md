@@ -68,3 +68,7 @@ Candidates 301-400 grade-checked: A91 B1 C1 F1 UNVERIFIED6. 10 Grade-A 100/100 i
 ## Batch 6 (2026-12-31)
 
 Candidates 401-500 grade-checked: A90 B3 D1 UNVERIFIED6. 10 Grade-A installed text-only (DeepTutor Apache-2.0, marketingskills/emilkowalski/K-Dense MIT); scripts excluded (matchms, omero-integration, shap), eduhub.json excluded, nothing executed. Pathway BSL, Twenty AGPL, CC BY-NC-SA held; Grade D, screen-capture, lab-robot and scraping skills do-not-install.
+
+## Batch 7 (2026-12-31)
+
+Candidates 501-600 grade-checked: A84 UNVERIFIED16. 9 of 10 proposed Grade-A 100/100 installed text-only after explicit blocked-repo yes for github/awesome-copilot and wshobson/agents (plus sickn33/agentic-awesome-skills; all MIT); batch-files .txt templates only, no .bat/.cmd, no scripts/hooks/MCP/executables, nothing executed. culture-index removed upstream — not installed, no substitute. AGPL/GPL/PolyForm-NC/FSL/custom licenses held; scraping/automation do-not-install.
