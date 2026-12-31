@@ -4,14 +4,14 @@
 
 This is my personal AI skills library: one organized catalog of every skill I own and use with my AI agents, so I can find the right skill fast and know what is installed, what it does, and whether it is safe to use.
 
-Right now I own **5,942 installed skills**. This repo catalogues all of them — name, category, description, source, license, security grade and duplicate status — and keeps the reports, indexes and installer I need to manage them. The skill files themselves live in my local `custom-skills/` folder; this repo is the control center that tracks them.
+Right now I own **5,952 installed skills**. This repo catalogues all of them — name, category, description, source, license, security grade and duplicate status — and keeps the reports, indexes and installer I need to manage them. The skill files themselves live in my local `custom-skills/` folder; this repo is the control center that tracks them.
 
-It also tracks **2,971 candidate skills** I do not own yet. Candidates are checked in batches of 100 (600 checked so far): each one gets a verified security grade and license check, and only Grade-A, text-only skills with permissive licenses get installed, after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
+It also tracks **2,971 candidate skills** I do not own yet. Candidates are checked in batches of 100 (700 checked so far): each one gets a verified security grade and license check, and only Grade-A, text-only skills with permissive licenses get installed, after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
 
 ## How to use it
 
 **Find a skill**
-- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 5,942 owned skills, 20 fields each. Filter by Category, Tags or Security Grade.
+- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 5,952 owned skills, 20 fields each. Filter by Category, Tags or Security Grade.
 - Browse `MASTER-SKILLS-INDEX.md` for counts by category, then open a category index (for example `Development/README.md` or `SEO/README.md`) to see what is in that area.
 
 **See what is ready or needs review**
@@ -36,7 +36,7 @@ It also tracks **2,971 candidate skills** I do not own yet. Candidates are check
 
 | File / folder | What it is |
 |---|---|
-| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 5,942 owned skills |
+| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 5,952 owned skills |
 | `MASTER-SKILLS-INDEX.md` | Counts by category and library status |
 | Category folders (e.g. `AI-Agents/`, `Development/`, `SEO/`) | Index of owned skills in each category |
 | `DISCOVERY-BATCH-1.csv` | 2,971 candidate skills not yet owned, with grades where checked |

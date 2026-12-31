@@ -45,6 +45,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Documentation` (meth
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **123** of 5,942 total.
+- Owned in this category: **123** of 5,952 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `api-docs` (OWN-05904), `doc-gen` (OWN-05905).

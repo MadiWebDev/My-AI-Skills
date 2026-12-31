@@ -67,3 +67,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 7 install complete (2026-12-31)
 - 9 of 10 installed text-only after user approvals incl. explicit blocked-repo yes (github/awesome-copilot, wshobson/agents); counts 5,933 -> 5,942, zero overwrites, skill-search verified. culture-index removed upstream, skipped, no substitute. Candidates grade-checked 600/2,971.
+
+## Batch 8 grade-check (2026-12-31)
+- Candidates 601-700 (ranks 1465-1580) grade-checked sequentially, zero 429s: A 79 / B 4 / C 1 / UNVERIFIED 16. Proposed install batch = 10 (6 core + 4 optional, MIT/Apache-2.0 text-only), awaiting user approval. Repo-internal PostHog/Tabler held; browser-automation/scraping/offensive/red-team and critical-finding Grade B/C do-not-install (12). Candidates grade-checked 700/2,971.
+
+## Batch 8 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval incl. explicit blocked-repo yes (github/awesome-copilot); counts 5,942 -> 5,952, zero overwrites, skill-search verified. Candidates grade-checked 700/2,971.

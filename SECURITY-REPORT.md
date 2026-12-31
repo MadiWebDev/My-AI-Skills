@@ -72,3 +72,7 @@ Candidates 401-500 grade-checked: A90 B3 D1 UNVERIFIED6. 10 Grade-A installed te
 ## Batch 7 (2026-12-31)
 
 Candidates 501-600 grade-checked: A84 UNVERIFIED16. 9 of 10 proposed Grade-A 100/100 installed text-only after explicit blocked-repo yes for github/awesome-copilot and wshobson/agents (plus sickn33/agentic-awesome-skills; all MIT); batch-files .txt templates only, no .bat/.cmd, no scripts/hooks/MCP/executables, nothing executed. culture-index removed upstream — not installed, no substitute. AGPL/GPL/PolyForm-NC/FSL/custom licenses held; scraping/automation do-not-install.
+
+## Batch 8 (2026-12-31)
+
+Candidates 601-700 grade-checked: A79 B4 C1 UNVERIFIED16. 10 proposed Grade-A (9 at 100/100, agent-owasp-compliance 96/100 defensive) installed text-only after explicit blocked-repo yes for github/awesome-copilot (plus anthropics/financial-services Apache-2.0, Yeachan-Heo/oh-my-claudecode MIT); no scripts/hooks/MCP/executables/package installs, nothing executed. Critical-finding Grade B/C credential-exfiltration skills (1526, 1574), browser automation, scraping and offensive/red-team skills do-not-install.

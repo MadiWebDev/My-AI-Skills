@@ -76,3 +76,14 @@
 ## 2026-12-31 — Batch 7 install complete (9 of 10)
 - 9 Grade-A 100/100 skills installed text-only (5,933 → 5,942): batch-files, chromium-tab-visibility, efcore-d2-db-diagram, code-exemplars-blueprint-generator (github/awesome-copilot @ae3bbb4, MIT), claude-defender, 2d-games (sickn33/agentic-awesome-skills @f63ddc6, MIT), ai-debt-detector, connectivity-triage, team-communication-protocols (wshobson/agents @6bd8827, MIT). Explicit blocked-repo yes given for awesome-copilot and wshobson/agents. No scripts/hooks/MCP/executables (batch-files .txt templates only), nothing executed, zero overwrites, skill-search verified.
 - culture-index removed upstream — not installed, no substitute. Catalog 5,942 rows; candidates grade-checked 600/2,971.
+
+## 2026-12-31 — Grade-check 601-700 (Batch 8 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 1465-1580) from public skillsdirectory pages, fetched sequentially: A 79, B 4, C 1, D 0, F 0, UNVERIFIED 16 (grade absent from page text; zero 429 rate-limit hits).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only), manual-inspection 28 (title-only/overlap, bundled scripts, financial-services set, Grade B 1501/1566/1577), hold 34 (repo-internal PostHog/Tabler/WeKnora/Langfuse, paid keys/subscriptions, Azure account actions, Oracle-to-Postgres family duplicates), do-not-install 12 (Playwright/browser automation, scraping, offensive/red-team, Grade B/C critical credential-exfiltration findings 1526/1574), unverified-hold 16 (incl. security/cloud-deception 1575/1578/1579/1580).
+- Licenses verified for all 13 source repos: MIT / MIT-outside-ee (PostHog, Langfuse) / Apache-2.0 only; no license holds this batch.
+- DISCOVERY-BATCH-1.csv updated for 84 verified rows only; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade8.csv kept local (gitignored).
+- Outputs: GRADE-CHECK-601-700.csv/.md, PROPOSED-INSTALL-BATCH-8.md. Nothing installed or pushed. Candidates grade-checked 700/2,971.
+
+## 2026-12-31 — Batch 8 install complete
+- 10 Grade-A skills installed text-only (5,942 → 5,952): ios-testing-debugging, java-debugging, qdrant-monitoring, react-container-presentation-component, sql-code-review, qdrant-deployment-options, agent-owasp-compliance (A 96/100), migrating-oracle-to-postgres-stored-procedures (github/awesome-copilot @ae3bbb4, MIT), clean-data-xls (anthropics/financial-services, Apache-2.0), typescript-best-practices (Yeachan-Heo/oh-my-claudecode, MIT). Explicit blocked-repo yes given for awesome-copilot. No scripts/hooks/MCP/executables/package installs, nothing executed, zero overwrites, skill-search verified.
+- Catalog 5,952 rows; candidates grade-checked 700/2,971.

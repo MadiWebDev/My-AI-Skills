@@ -106,3 +106,7 @@ Re-checked the 9 newly installed Batch-3 skills against the 5,894 prior owned na
 ## Batch 7 re-check (2026-12-31)
 
 9 new skills: 0 folder collisions vs 5,933 owned, before/after diff exactly 9 folders (5,933 → 5,942), zero overwrites. culture-index removed upstream, not installed, no substitute.
+
+## Batch 8 re-check (2026-12-31)
+
+10 new skills: 0 folder collisions vs 5,942 owned, before/after diff exactly 10 folders (5,942 → 5,952), zero overwrites.
