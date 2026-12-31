@@ -48,5 +48,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `SEO` (method: `../CL
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **170** of 6,002 total.
+- Owned in this category: **170** of 6,012 total.
 - New Batch-3 Grade-A installs here: none.

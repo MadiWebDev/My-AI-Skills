@@ -148,3 +148,15 @@
 ## 2026-12-31 — Batch 13 install complete
 - 10 Grade-A skills installed text-only (5,992 → 6,002): playwright-recording-processor (Jeffallan/claude-skills, MIT), system-design-architect (AkashSingh3031/The-Complete-FAANG-Preparation, MIT), neoclassical-ledger-ui (MengTo/Skills, MIT), open-pencil (open-pencil/open-pencil, MIT), game-research-websearch (rehan-remade/universal-modder, MIT), convex-agent, convex-suggest (openclaw/clawhub, MIT), kubescape-scan (kubescape/kubescape, Apache-2.0), generate-2d-map (0x0funky/agent-sprite-forge, MIT; SKILL.md + references/schemas text only), xberg-chunking (xberg-io/xberg, MIT). Excluded 78 script/agent/asset/media files; repo-root LICENSE added where absent; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,002/1,200.
 - Catalog 6,002 rows; candidates grade-checked 1,200/2,971.
+
+## 2026-12-31 — Grade-check 1201-1300 (Batch 14 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 2157-2263) from public skillsdirectory pages, fetched sequentially in two halves: A 90, F 1, UNVERIFIED 9 (zero 429/500s; 25 title-grade-only rows, score/date blank).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only install), manual-inspection 23 (YouTube/game/finance overlaps), hold 52 (AGPL-3.0/GPL-2.0/CC BY-SA/custom/source-available/attribution-condition license-held, paid keys/account/deploy, repo-internal/hosted workflows), do-not-install 6 (Grade F critical-finding indirect-injection, remote-CLI-stub school-lunch, yt-dlp, scraping x3), unverified-hold 9.
+- Licenses verified for all 28 source repos: MIT x13, Apache-2.0 x9, AGPL-3.0/GPL-2.0/CC BY-SA/iPolloWork Source Available/Transitions.dev custom/yang0 attribution-condition held.
+- DISCOVERY-BATCH-1.csv updated for 91 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade14.csv kept local (gitignored).
+- README counts updated: 6,002 installed / 1,300 checked / 1,671 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1201-1300.csv/.md, PROPOSED-INSTALL-BATCH-14.md. Nothing installed or pushed. Candidates grade-checked 1,300/2,971.
+
+## 2026-12-31 — Batch 14 install complete
+- 10 Grade-A skills installed text-only (6,002 → 6,012): yt-chapters, yt-package, yt-retention (Jakeschincariol/youtube-agent-skill, MIT), atlas-postgres, atlas-clickhouse (ariga/atlas, Apache-2.0), memory-rag-poisoning-detection, owasp-asi (Tencent/AI-Infra-Guard, Apache-2.0), logo-design (kaankiziltug/logo-design-skill, MIT; references/templates text only), character-refs (eternityspring/shuohao-skills, Apache-2.0), design-tokens (BuilderIO/agent-native, MIT). Excluded 1,456 script/asset/media files; repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,012/1,300.
+- Catalog 6,012 rows; candidates grade-checked 1,300/2,971.

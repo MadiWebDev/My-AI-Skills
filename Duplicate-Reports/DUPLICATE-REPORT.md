@@ -130,3 +130,7 @@ Re-checked the 9 newly installed Batch-3 skills against the 5,894 prior owned na
 ## Batch 13 re-check (2026-12-31)
 
 10 new skills: 0 folder collisions vs 5,992 owned, before/after diff exactly 10 folders (5,992 → 6,002), zero overwrites.
+
+## Batch 14 re-check (2026-12-31)
+
+10 new skills: 0 folder collisions vs 6,002 owned, before/after diff exactly 10 folders (6,002 → 6,012), zero overwrites.
