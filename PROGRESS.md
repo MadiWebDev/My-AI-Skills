@@ -130,3 +130,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 17 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 6,032 -> 6,042, zero overwrites, skill-search verified. Candidates grade-checked 1,600/2,971.
+
+## Batch 18 grade-check (2027-01-01)
+- Candidates 1601-1700 (ranks 2593-2701) grade-checked sequentially, zero 429/500s: A 93 / B 5 / C 1 / D 1. Proposed install batch = 10 (6 core + 4 optional, all A 100/100, MIT/Apache-2.0 text-only), awaiting user approval. Grade D/C pipe-to-shell, B critical-finding, game-hacking and scraping skills do-not-install (7); AGPL/GPL/CC-NC/BSL/no-license held. Candidates grade-checked 1,700/2,971.
+
+## Batch 18 install complete (2027-01-01)
+- 10 of 10 installed text-only after user approval; disk counts 6,044 -> 6,054, zero overwrites, skill-search verified. Catalog reconciled with 2 local skills added outside program (auth_owner_access_hardening, posted_demand_client_hunt): catalog 6,042 -> 6,054 rows, equal to disk. Candidates grade-checked 1,700/2,971.
