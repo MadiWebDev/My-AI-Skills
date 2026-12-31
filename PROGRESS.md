@@ -100,3 +100,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 12 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 5,982 -> 5,992, zero overwrites, skill-search verified. Candidates grade-checked 1,100/2,971.
+
+## Batch 13 grade-check (2026-12-31)
+- Candidates 1101-1200 (ranks 2045-2156) grade-checked sequentially, no 429s reported: A 77 / B 4 / C 2 / D 3 / F 1 / UNVERIFIED 13. Proposed install batch = 10 (6 core + 4 optional, MIT/Apache-2.0 text-only), awaiting user approval. Offensive Claude-Red set, critical-finding, scraping and browser-automation/stealth skills do-not-install (14); Elastic-2.0/GPL-3.0/CC BY-NC/custom-additional-terms/unverified-license held. Candidates grade-checked 1,200/2,971.
+
+## Batch 13 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 5,992 -> 6,002, zero overwrites, skill-search verified. Candidates grade-checked 1,200/2,971.

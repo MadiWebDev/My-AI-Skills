@@ -136,3 +136,15 @@
 ## 2026-12-31 — Batch 12 install complete
 - 10 Grade-A 100/100 skills installed text-only (5,982 → 5,992): biascheck (danielmiessler/LifeOS, MIT), retrieval-diagnostics (muratcankoylan/Agent-Skills-for-Context-Engineering, MIT), scalar-mock-server (scalar/scalar, MIT), data-cleaning, kpi-dashboard (genspark-ai/genoffice, Apache-2.0), directing-stickman-videos (doorlessai/stickman-video-director, MIT; SKILL.md + references + example text only), product-business-analysis, validate-data (XiaomiMiMo/MiMo-Code, MIT), ig-repurpose (Jakeschincariol/instagram-agent-skill, MIT), nuxt-expert (Jeffallan/claude-skills, MIT). Excluded 2,828 files (scripts, agents/openai.yaml, stickman assets/scripts/tests/package/media); repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 5,992/1,100.
 - Catalog 5,992 rows; candidates grade-checked 1,100/2,971.
+
+## 2026-12-31 — Grade-check 1101-1200 (Batch 13 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 2045-2156) from public skillsdirectory pages, fetched sequentially: A 77, B 4, C 2, D 3, F 1, UNVERIFIED 13 (no 429s reported; 37 title-grade-only rows, score/date blank).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only install), manual-inspection 26 (generic expert/video-workflow overlap), hold 39 (Elastic-2.0/GPL-3.0/CC BY-NC/custom-additional-terms/unverified-license held, paid keys/account/deploy, repo-internal), do-not-install 14 (offensive Claude-Red set, critical-finding Prompt Guard/Review Analysis, social scraping, Pinchtab stealth, browser automation), unverified-hold 11.
+- Licenses verified for all 40 source repos: MIT x21, Apache-2.0 x10, Elastic-2.0/GPL-3.0/CC BY-NC/MiniMax Community/Popost/treg/holaOS additional-terms/dbskill custom/MITNC custom/unverified held. No AGPL holds.
+- DISCOVERY-BATCH-1.csv updated for 87 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade13.csv kept local (gitignored).
+- README counts updated: 5,992 installed / 1,200 checked / 1,771 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1101-1200.csv/.md, PROPOSED-INSTALL-BATCH-13.md. Nothing installed or pushed. Candidates grade-checked 1,200/2,971.
+
+## 2026-12-31 — Batch 13 install complete
+- 10 Grade-A skills installed text-only (5,992 → 6,002): playwright-recording-processor (Jeffallan/claude-skills, MIT), system-design-architect (AkashSingh3031/The-Complete-FAANG-Preparation, MIT), neoclassical-ledger-ui (MengTo/Skills, MIT), open-pencil (open-pencil/open-pencil, MIT), game-research-websearch (rehan-remade/universal-modder, MIT), convex-agent, convex-suggest (openclaw/clawhub, MIT), kubescape-scan (kubescape/kubescape, Apache-2.0), generate-2d-map (0x0funky/agent-sprite-forge, MIT; SKILL.md + references/schemas text only), xberg-chunking (xberg-io/xberg, MIT). Excluded 78 script/agent/asset/media files; repo-root LICENSE added where absent; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,002/1,200.
+- Catalog 6,002 rows; candidates grade-checked 1,200/2,971.

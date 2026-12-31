@@ -47,5 +47,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Image-Generation` (m
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **55** of 5,992 total.
+- Owned in this category: **56** of 6,002 total.
 - New Batch-3 Grade-A installs here: none.

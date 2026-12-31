@@ -46,5 +46,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `UI-UX` (method: `../
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **206** of 5,992 total.
+- Owned in this category: **208** of 6,002 total.
 - New Batch-3 Grade-A installs here: `token-map` (OWN-05899).

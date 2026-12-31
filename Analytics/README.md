@@ -44,6 +44,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Analytics` (method: 
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **163** of 5,992 total.
+- Owned in this category: **163** of 6,002 total.
 - New Batch-3 Grade-A installs here: `trading-analysis-dashboard-template` (OWN-05902).
 - New Batch-4 Grade-A installs here: `sublinear-solver` (OWN-05907).
