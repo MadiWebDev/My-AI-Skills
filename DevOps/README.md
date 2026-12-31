@@ -48,5 +48,5 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `DevOps` (method: `..
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **278** of 5,972 total.
+- Owned in this category: **279** of 5,982 total.
 - New Batch-3 Grade-A installs here: none.

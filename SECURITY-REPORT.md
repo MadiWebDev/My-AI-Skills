@@ -84,3 +84,7 @@ Candidates 701-800 grade-checked: A57 B9 C1 D2 F2 UNVERIFIED29. 10 proposed Grad
 ## Batch 10 (2026-12-31)
 
 Candidates 801-900 grade-checked: A74 B7 C3 D2 F1 UNVERIFIED13. 10 proposed Grade-A (9 at 100/100, deslop title-only) installed text-only (davila7/claude-code-templates, abiosoft/colima @49dfe87, alirezarezvani/claude-skills @40b19f3, every-app/open-seo, gastownhall/beads; all MIT; 19 script/asset/agent files excluded incl. scripts/*.py, assets/*.mjs/js, crd_template.yaml, reconcile_skeleton.go, agents/openai.yaml); no hooks/MCP/executables/keys, nothing executed. Offensive red-team, Grade F/D/C critical-finding, browser-automation and license-held skills do-not-install.
+
+## Batch 11 (2026-12-31)
+
+Candidates 901-1000 grade-checked: A90 B8 D1 F1 UNVERIFIED0. 10 proposed Grade-A 100/100 installed text-only (xerj-org/xerj, google/skills, nexu-io/openmotion — Apache-2.0; JimLiu/baoyu-skills, phuryn/pm-skills, firecrawl/anydoc — MIT; 4 files excluded: scripts/lint_cleanup_policy.py, scripts/upgrade_policy.py, scripts/audit_cluster.sh, agents/openai.yaml; xerj plugin .mcp.json/plugin.json/commands not copied); no hooks/MCP/executables/keys, nothing executed. Offensive Decepticon set incl. Grade F prompt-injection, critical credential-exfiltration findings, browser automation/scraping, YouTube downloading and GPL/commercial/custom-license skills do-not-install.

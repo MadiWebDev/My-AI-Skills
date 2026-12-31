@@ -109,3 +109,15 @@
 ## 2026-12-31 — Batch 10 install complete
 - 10 Grade-A skills installed text-only (5,962 → 5,972): rag-milvus (davila7/claude-code-templates, MIT), colima (abiosoft/colima @49dfe87, MIT), design-qa, fda-consultant-specialist, kubernetes-operator, memory-engineering, marketing-context, pw-review (alirezarezvani/claude-skills @40b19f3, MIT), deslop (every-app/open-seo, MIT, Grade A title-only), beads (gastownhall/beads, MIT). Excluded 19 files (scripts/*.py, assets/*.mjs/js, crd_template.yaml, reconcile_skeleton.go, agents/openai.yaml); repo-root LICENSE added where absent; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified.
 - Catalog 5,972 rows; candidates grade-checked 900/2,971.
+
+## 2026-12-31 — Grade-check 901-1000 (Batch 11 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 1828-1933) from public skillsdirectory pages, fetched sequentially: A 90, B 8, D 1, F 1, UNVERIFIED 0 (zero 429s; three HTTP 500s retried once, all Grade A 100/100).
+- Verdicts: approve 10 (6 core + 4 optional, MIT/Apache-2.0, text-only install), manual-inspection 29 (overlap/repo-internal/account-action), hold 33 (license unverified cursor/openai, GPL/Elastic/commercial/custom/EPL held, paid keys/account provisioning), do-not-install 28 (offensive Decepticon set, critical-finding B, Grade D/F, browser automation, reverse-engineered Gemini Web, scraping, YouTube downloading).
+- Licenses verified for all 24 source repos: MIT x6, Apache-2.0 x9, GPL-3.0/Elastic-2.0/commercial/custom/EPL held, cursor/plugins + openai/skills no root LICENSE (UNVERIFIED).
+- DISCOVERY-BATCH-1.csv updated for 100 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade11.csv kept local (gitignored).
+- README updated after repo rename to Skills-center: title "# Skills-center", counts 5,972 installed / 1,000 checked, purpose+how-to-use only, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-901-1000.csv/.md, PROPOSED-INSTALL-BATCH-11.md. Nothing installed or pushed. Candidates grade-checked 1,000/2,971.
+
+## 2026-12-31 — Batch 11 install complete
+- 10 Grade-A 100/100 skills installed text-only (5,972 → 5,982): xerj-knowledge (xerj-org/xerj, Apache-2.0), artifact-registry-troubleshooting, bigquery-bigframes, cloud-armor-crs-rule-upgrader, gke-workload-security (google/skills, Apache-2.0), baoyu-podcast-summary (JimLiu/baoyu-skills, MIT), cohort-analysis, sql-queries (phuryn/pm-skills, MIT), convert-documents-to-markdown (firecrawl/anydoc, MIT), openmotion-pastel-flat-2d (nexu-io/openmotion, Apache-2.0). Excluded 4 files (3 scripts, agents/openai.yaml); repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README title Skills-center, counts 5,982/1,000.
+- Catalog 5,982 rows; candidates grade-checked 1,000/2,971.

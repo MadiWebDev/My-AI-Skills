@@ -85,3 +85,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 10 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 5,962 -> 5,972, zero overwrites, skill-search verified. Candidates grade-checked 900/2,971.
+
+## Batch 11 grade-check (2026-12-31)
+- Candidates 901-1000 (ranks 1828-1933) grade-checked sequentially, zero 429s (3 HTTP 500s retried once, all A 100/100): A 90 / B 8 / D 1 / F 1 / UNVERIFIED 0. Proposed install batch = 10 (6 core + 4 optional, MIT/Apache-2.0 text-only), awaiting user approval. Offensive Decepticon set, browser automation, scraping/YouTube-download and critical-finding skills do-not-install (28); GPL/Elastic/commercial/custom/EPL and unverified-license (cursor/openai) held. README title updated to Skills-center after repo rename. Candidates grade-checked 1,000/2,971.
+
+## Batch 11 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 5,972 -> 5,982, zero overwrites, skill-search verified. Candidates grade-checked 1,000/2,971.
