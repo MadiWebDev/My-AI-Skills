@@ -91,3 +91,6 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 11 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 5,972 -> 5,982, zero overwrites, skill-search verified. Candidates grade-checked 1,000/2,971.
+
+## README full refresh (2026-12-31)
+- README.md rewritten for Skills-center: at-a-glance counts, verified 18-category table (sum 5,982), how-to-use, file map, rules. Zero skillsdirectory mentions. Installed 5,982; candidates grade-checked 1,000/2,971.

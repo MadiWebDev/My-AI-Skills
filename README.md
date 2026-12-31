@@ -1,36 +1,80 @@
 # Skills-center
 
-## What this repo is for
+My personal AI skills library — one organized catalog of every skill I own and use with my AI agents, so I can find the right skill fast and know what is installed, what it does, where it came from, and whether it is safe to use.
 
-This is my personal AI skills library: one organized catalog of every skill I own and use with my AI agents, so I can find the right skill fast and know what is installed, what it does, and whether it is safe to use.
+The skill files themselves live in my local `custom-skills/` folder. This repo is the control center that tracks them: the searchable catalog, category indexes, security and duplicate reports, the Windows installer, and the batch-by-batch record of what was checked, installed, held, or rejected — and why.
 
-Right now I own **5,982 installed skills**. This repo catalogues all of them — name, category, description, source, license, security grade and duplicate status — and keeps the reports, indexes and installer I need to manage them. The skill files themselves live in my local `custom-skills/` folder; this repo is the control center that tracks them.
+## At a glance
 
-It also tracks **2,971 candidate skills** I do not own yet. Candidates are checked in batches of 100 (1,000 checked so far): each one gets a verified security grade and license check, and only Grade-A, text-only skills with permissive licenses get installed, after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
+| | Count |
+|---|---|
+| Installed skills I own | **5,982** |
+| Catalog fields per skill | 20 |
+| Categories | 18 |
+| Candidate skills tracked (not owned yet) | 2,971 |
+| Candidates grade-checked so far | 1,000 of 2,971 |
+| Candidates still to check | 1,971 |
+
+Candidates are checked in batches of 100. Each one gets a verified security grade and a license check against its source repo. Only Grade-A, text-only skills with permissive licenses (MIT / Apache-2.0) get installed, and only after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
+
+## What is in the library
+
+Owned skills by category, from the catalog:
+
+| Category | Skills |
+|---|---:|
+| AI-Agents | 1,616 |
+| Development | 943 |
+| Other | 717 |
+| Testing-QA | 649 |
+| Business | 301 |
+| DevOps | 279 |
+| Marketing | 216 |
+| Security | 206 |
+| UI-UX | 206 |
+| SEO | 170 |
+| Analytics | 160 |
+| Video-Generation | 159 |
+| Documentation | 124 |
+| Databases | 77 |
+| Research | 63 |
+| Image-Generation | 55 |
+| Blockchain-Web3 | 24 |
+| Education | 17 |
+| **Total** | **5,982** |
+
+Each category folder (for example `Development/` or `SEO/`) contains an index of the owned skills in that area. `MASTER-SKILLS-INDEX.md` has the same counts with links to every category index.
 
 ## How to use it
 
-**Find a skill**
-- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 5,982 owned skills, 20 fields each. Filter by Category, Tags or Security Grade.
-- Browse `MASTER-SKILLS-INDEX.md` for counts by category, then open a category index (for example `Development/README.md` or `SEO/README.md`) to see what is in that area.
+### Find a skill
 
-**See what is ready or needs review**
+- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 5,982 owned skills, 20 fields each (name, category, description, source, license, security grade, duplicate status, local folder, tags, and more). Filter by Category, Tags, or Security Grade.
+- Or browse `MASTER-SKILLS-INDEX.md`, then open a category index to see what is in that area.
+
+### See what is ready or needs review
+
 - `READY-TO-INSTALL.md` — what is already installed and ready to use.
 - `MANUAL-REVIEW.md` — skills flagged for a closer look before relying on them.
-- `SECURITY-REPORT.md` — security grades, audit policy and per-batch results.
+- `SECURITY-REPORT.md` — security grades, audit policy, and per-batch results.
 - `Duplicate-Reports/DUPLICATE-REPORT.md` — duplicate and overlap checks. Nothing is deleted without approval.
+- `Unverified/` and `Quarantined/` — indexes of skills whose grade or license could not be verified, kept separate until they are.
 
-**Install skills on Windows**
+### Install skills on Windows
+
 - Use `Installation-Scripts/Windows/Install-Skills.ps1`. It has a menu and search/filter, shows the exact command and asks for confirmation before running anything, skips skills that already exist, and refuses unsafe grades.
-- Always run it with `-DryRun` first to preview what it would do.
+- Always run it with `-DryRun` first to preview what it would do. It has been static-reviewed but not yet tested on a real Windows machine, so the first run must be a dry run.
 
-**Use skills with other agents**
-- `AGENT-COMPATIBILITY.md` explains where skills go for Claude Code, Codex, Cursor and OpenCode, and what is still unverified.
+### Use skills with other agents
+
+- `AGENT-COMPATIBILITY.md` explains where skills go for Claude Code, Codex, Cursor, and OpenCode (verified from official docs). OpenClaw paths are still marked UNVERIFIED there.
 - `INSTALLATION-GUIDE.md` walks through installation step by step.
 
-**Keep the library updated**
+### Keep the library updated
+
+- New candidates are grade-checked in batches of 100: results land in `GRADE-CHECK-*.csv` / `.md`, and the proposed installs for each batch — with reasons, core vs optional — in `PROPOSED-INSTALL-BATCH-*.md`.
 - `tools/update_check.py` only reports available updates — it never replaces a trusted skill silently.
-- `UPDATE-LOG.md` and `PROGRESS.md` record every batch: what was checked, installed, held or rejected, and why.
+- `UPDATE-LOG.md` and `PROGRESS.md` record every batch: what was checked, installed, held, or rejected, and why.
 
 ## File map
 
@@ -41,23 +85,27 @@ It also tracks **2,971 candidate skills** I do not own yet. Candidates are check
 | Category folders (e.g. `AI-Agents/`, `Development/`, `SEO/`) | Index of owned skills in each category |
 | `DISCOVERY-BATCH-1.csv` | 2,971 candidate skills not yet owned, with grades where checked |
 | `Discovery/By-Category/` | The same candidates split by category |
-| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch |
+| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch (1,000 checked) |
 | `PROPOSED-INSTALL-BATCH-*.md` | Proposed install lists with reasons, core vs optional |
 | `READY-TO-INSTALL.md` | Installed and ready-to-use summary |
 | `MANUAL-REVIEW.md` | Review queues |
 | `SECURITY-REPORT.md` | Security audit policy and results |
 | `Duplicate-Reports/` | Duplicate detection reports |
+| `Unverified/` / `Quarantined/` | Unverified-grade and quarantined skill indexes |
 | `AGENT-COMPATIBILITY.md` | Per-agent install paths and compatibility |
 | `INSTALLATION-GUIDE.md` | Step-by-step installation guide |
 | `Installation-Scripts/Windows/` | Windows PowerShell installer (run `-DryRun` first) |
-| `tools/` | Catalog builder, discovery and update-check automation |
+| `tools/` | Catalog builder, discovery, and update-check automation |
 | `UPDATE-LOG.md` / `PROGRESS.md` | Batch history and current progress |
 | `DECISIONS.md` / `CLASSIFIER.md` | Design decisions and category classifier rules |
 
 ## Rules this library follows
 
-- Text-only installs: skill instructions and references only — no scripts, hooks or MCP servers copied or run.
-- Skip anything already installed; never overwrite an existing skill.
-- No API keys, sign-ups or spending as part of installing a skill.
-- Unverified stays unverified: grades, licenses and counts are only recorded when actually checked.
-- One full commit per batch, after verification.
+- **Text-only installs:** skill instructions and references only — no scripts, hooks, or MCP servers copied or run.
+- **Never overwrite:** anything already installed is skipped; existing skills are never replaced silently.
+- **Approval first:** no skill is installed, and nothing is pushed, without my approval.
+- **No keys or spending:** installing a skill never involves API keys, sign-ups, or payment. Skills that need them are held.
+- **License-checked:** restrictive or unverified licenses (AGPL, GPL, noncommercial, custom, commercial) are held, not installed.
+- **Defensive only:** offensive, scraping, and download-extraction skills are rejected, whatever their grade.
+- **Unverified stays unverified:** grades, licenses, and counts are only recorded when actually checked — never invented to fill a gap.
+- **One full commit per batch,** after verification.
