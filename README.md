@@ -8,12 +8,12 @@ The skill files themselves live in my local `custom-skills/` folder. This repo i
 
 | | Count |
 |---|---|
-| Installed skills I own | **6,022** |
+| Installed skills I own | **6,032** |
 | Catalog fields per skill | 20 |
 | Categories | 18 |
 | Candidate skills tracked (not owned yet) | 2,971 |
-| Candidates grade-checked so far | 1,400 of 2,971 |
-| Candidates still to check | 1,571 |
+| Candidates grade-checked so far | 1,500 of 2,971 |
+| Candidates still to check | 1,471 |
 
 Candidates are checked in batches of 100. Each one gets a verified security grade and a license check against its source repo. Only Grade-A, text-only skills with permissive licenses (MIT / Apache-2.0) get installed, and only after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
 
@@ -24,13 +24,13 @@ Owned skills by category, from the catalog:
 | Category | Skills |
 |---|---:|
 | AI-Agents | 1,620 |
-| Development | 948 |
+| Development | 951 |
 | Other | 717 |
-| Testing-QA | 650 |
+| Testing-QA | 651 |
 | Business | 303 |
-| DevOps | 280 |
-| Marketing | 217 |
-| Security | 210 |
+| DevOps | 282 |
+| Marketing | 218 |
+| Security | 211 |
 | UI-UX | 209 |
 | SEO | 170 |
 | Analytics | 165 |
@@ -38,10 +38,10 @@ Owned skills by category, from the catalog:
 | Documentation | 124 |
 | Databases | 79 |
 | Research | 66 |
-| Image-Generation | 60 |
+| Image-Generation | 62 |
 | Blockchain-Web3 | 24 |
 | Education | 17 |
-| **Total** | **6,022** |
+| **Total** | **6,032** |
 
 Each category folder (for example `Development/` or `SEO/`) contains an index of the owned skills in that area. `MASTER-SKILLS-INDEX.md` has the same counts with links to every category index.
 
@@ -49,7 +49,7 @@ Each category folder (for example `Development/` or `SEO/`) contains an index of
 
 ### Find a skill
 
-- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 6,022 owned skills, 20 fields each (name, category, description, source, license, security grade, duplicate status, local folder, tags, and more). Filter by Category, Tags, or Security Grade.
+- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 6,032 owned skills, 20 fields each (name, category, description, source, license, security grade, duplicate status, local folder, tags, and more). Filter by Category, Tags, or Security Grade.
 - Or browse `MASTER-SKILLS-INDEX.md`, then open a category index to see what is in that area.
 
 ### See what is ready or needs review
@@ -80,12 +80,12 @@ Each category folder (for example `Development/` or `SEO/`) contains an index of
 
 | File / folder | What it is |
 |---|---|
-| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 6,022 owned skills |
+| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 6,032 owned skills |
 | `MASTER-SKILLS-INDEX.md` | Counts by category and library status |
 | Category folders (e.g. `AI-Agents/`, `Development/`, `SEO/`) | Index of owned skills in each category |
 | `DISCOVERY-BATCH-1.csv` | 2,971 candidate skills not yet owned, with grades where checked |
 | `Discovery/By-Category/` | The same candidates split by category |
-| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch (1,400 checked) |
+| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch (1,500 checked) |
 | `PROPOSED-INSTALL-BATCH-*.md` | Proposed install lists with reasons, core vs optional |
 | `READY-TO-INSTALL.md` | Installed and ready-to-use summary |
 | `MANUAL-REVIEW.md` | Review queues |
@@ -108,4 +108,5 @@ Each category folder (for example `Development/` or `SEO/`) contains an index of
 - **License-checked:** restrictive or unverified licenses (AGPL, GPL, noncommercial, custom, commercial) are held, not installed.
 - **Defensive only:** offensive, scraping, and download-extraction skills are rejected, whatever their grade.
 - **Unverified stays unverified:** grades, licenses, and counts are only recorded when actually checked — never invented to fill a gap.
+- **License:** MIT (see `LICENSE`) covers this repo's own catalog, docs, and scripts. The third-party skills listed in the catalog keep their original licenses — check each skill's License field before reusing it.
 - **One full commit per batch,** after verification.

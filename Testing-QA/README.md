@@ -47,6 +47,6 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Testing-QA` (method:
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **650** of 6,022 total.
+- Owned in this category: **651** of 6,032 total.
 - New Batch-3 Grade-A installs here: `pptx-html-fidelity-audit` (OWN-05898).
 - New Batch-4 Grade-A installs here: `validate-plugin` (OWN-05908), `ship-it` (OWN-05913).

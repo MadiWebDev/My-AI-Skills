@@ -118,3 +118,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 15 install complete (2026-12-31)
 - 10 of 10 installed text-only after user approval; counts 6,012 -> 6,022, zero overwrites, skill-search verified. Candidates grade-checked 1,400/2,971.
+
+## Batch 16 grade-check (2026-12-31)
+- Candidates 1401-1500 (ranks 2372-2478) grade-checked sequentially, zero 429/500s: A 97 / B 3. Proposed install batch = 10 (6 core + 4 optional, all A 100/100, MIT/Apache-2.0 text-only), awaiting user approval. Critical-finding mirrord B set, logged-in Playwright publishers and design scraping do-not-install (6); AGPL-3.0/CC BY-SA/BSL/Elastic-2.0/Commons Clause license-held (61 of 100). Candidates grade-checked 1,500/2,971.
+
+## Batch 16 install complete (2026-12-31)
+- 10 of 10 installed text-only after user approval; counts 6,022 -> 6,032, zero overwrites, skill-search verified. Candidates grade-checked 1,500/2,971.

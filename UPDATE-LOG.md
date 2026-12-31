@@ -172,3 +172,15 @@
 ## 2026-12-31 — Batch 15 install complete
 - 10 Grade-A skills installed text-only (6,012 → 6,022): omh-finance-analysis (rlaope/oh-my-hermes, MIT), technology-selection, dump-collect (dotnet/skills, MIT), generate2dsprite (0x0funky/agent-sprite-forge, MIT), get-prompt-from-image (wuyoscar/GPT-Image2-Skill, MIT), missing-value-handling, outlier-coloring (OpenSenseNova/SenseNova-Skills, MIT), verify-security (fengshao1227/ccg-workflow, MIT, defensive), feast-user-guide (feast-dev/feast, Apache-2.0), publication-chart-skill (Galaxy-Dawn/claude-scholar, MIT). Excluded 33 script/agents files; repo-root LICENSE added; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,022/1,400.
 - Catalog 6,022 rows; candidates grade-checked 1,400/2,971.
+
+## 2026-12-31 — Grade-check 1401-1500 (Batch 16 preparation, local only)
+- Grade-checked next 100 not-owned candidates (ranks 2372-2478) from public skillsdirectory pages, fetched sequentially: A 97, B 3 (zero 429/500s; all 100 verified, scores/dates shown).
+- Verdicts: approve 10 (6 core + 4 optional, all A 100/100, MIT/Apache-2.0, text-only install), manual-inspection 20 (Orkas repo-internal, mirrord cluster, overlaps, high-finding code audit), hold 64 (AGPL-3.0 x44, CC BY-SA x12, Business Source License, Elastic-2.0, Commons Clause license-held; account/repo-internal), do-not-install 6 (critical-finding mirrord B set, logged-in Playwright publishers, design scraping).
+- Licenses verified for all 16 source repos: MIT x9, Apache-2.0 x1, AGPL-3.0/CC BY-SA/BSL/Elastic-2.0/Commons Clause held.
+- DISCOVERY-BATCH-1.csv updated for 100 verified rows; row count unchanged 4,065; backup DISCOVERY-BATCH-1.pre-grade16.csv kept local (gitignored).
+- README counts updated: 6,022 installed / 1,500 checked / 1,471 remaining, zero skillsdirectory mentions.
+- Outputs: GRADE-CHECK-1401-1500.csv/.md, PROPOSED-INSTALL-BATCH-16.md. Nothing installed or pushed. Candidates grade-checked 1,500/2,971.
+
+## 2026-12-31 — Batch 16 install complete (10 Grade-A, text-only)
+- 10 Grade-A 100/100 skills installed text-only (6,022 → 6,032): skill-hook-generator (ZJU-REAL/Easel, Apache-2.0), build-with-tinybase (tinyplex/tinybase, MIT), gemini-carousel, gemini-infographic (charlie947/social-media-skills, MIT), authentication-patterns, test-suite-architect (zebbern/claude-code-guide, MIT), luban-schema-design, luban-validator (focus-creative-games/luban, MIT), mirrord-kafka, mirrord-temporal (metalbear-co/mirrord, MIT). Excluded 3 script/agents files; repo-root LICENSE added to each; no hooks/MCP/executables/keys, nothing executed, zero overwrites, skill-search verified. README counts 6,032/1,500 + MIT license scope line.
+- Catalog 6,032 rows; candidates grade-checked 1,500/2,971.
