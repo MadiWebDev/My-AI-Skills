@@ -142,3 +142,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 19 install complete (2027-01-01)
 - 10 of 10 installed text-only after user approval; disk/catalog 6,054 -> 6,064, zero overwrites, skill-search verified, per-plugin MIT licenses verified. Candidates grade-checked 1,800/2,971.
+
+## Batch 20 grade-check (2027-01-01)
+- Candidates 1801-1900 (ranks 2802-2907) grade-checked sequentially in two halves, zero 429/500s: A 85 / B 3 / UNVERIFIED 12 (35 title-grade-only, blank score/date never invented). Proposed install batch = 10 (6 core A 100/100 + 4 optional title-grade A, MIT text-only), awaiting user approval. Offensive, scraping, wallet-key and critical-finding skills do-not-install (14); Figma no-LICENSE/account set, MPL-2.0/FSL-1.1 and templated paid variants held. Installed/catalog 6,064 = disk 6,064. Candidates grade-checked 1,900/2,971.
+
+## Batch 20 install complete (2027-01-02)
+- 10 of 10 installed text-only after user approval; disk/catalog 6,064 -> 6,074, zero overwrites, skill-search verified, MIT repo licenses verified (agent-bom Apache-2.0 page vs MIT repo recorded). Candidates grade-checked 1,900/2,971.
