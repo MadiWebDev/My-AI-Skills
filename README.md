@@ -8,12 +8,12 @@ The skill files themselves live in my local `custom-skills/` folder. This repo i
 
 | | Count |
 |---|---|
-| Installed skills I own | **6,074** |
+| Installed skills I own | **6,084** |
 | Catalog fields per skill | 20 |
 | Categories | 18 |
 | Candidate skills tracked (not owned yet) | 2,971 |
-| Candidates grade-checked so far | 1,900 of 2,971 |
-| Candidates still to check | 1,071 |
+| Candidates grade-checked so far | 2,000 of 2,971 |
+| Candidates still to check | 971 |
 
 Candidates are checked in batches of 100. Each one gets a verified security grade and a license check against its source repo. Only Grade-A, text-only skills with permissive licenses (MIT / Apache-2.0) get installed, and only after my approval. Nothing is installed automatically, and no downloaded scripts or hooks are ever run.
 
@@ -27,21 +27,21 @@ Owned skills by category, from the catalog:
 | Development | 951 |
 | Other | 721 |
 | Testing-QA | 651 |
-| Business | 305 |
+| Business | 306 |
 | DevOps | 287 |
-| Marketing | 220 |
-| Security | 217 |
+| Marketing | 221 |
+| Security | 222 |
 | UI-UX | 211 |
 | SEO | 176 |
 | Analytics | 168 |
-| Video-Generation | 164 |
+| Video-Generation | 165 |
 | Documentation | 124 |
 | Databases | 83 |
 | Research | 66 |
 | Image-Generation | 63 |
 | Blockchain-Web3 | 26 |
-| Education | 18 |
-| **Total** | **6,074** |
+| Education | 20 |
+| **Total** | **6,084** |
 
 Each category folder (for example `Development/` or `SEO/`) contains an index of the owned skills in that area. `MASTER-SKILLS-INDEX.md` has the same counts with links to every category index.
 
@@ -49,7 +49,7 @@ Each category folder (for example `Development/` or `SEO/`) contains an index of
 
 ### Find a skill
 
-- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 6,074 owned skills, 20 fields each (name, category, description, source, license, security grade, duplicate status, local folder, tags, and more). Filter by Category, Tags, or Security Grade.
+- Search `SKILLS-CATALOG.csv` or `SKILLS-CATALOG.xlsx` — all 6,084 owned skills, 20 fields each (name, category, description, source, license, security grade, duplicate status, local folder, tags, and more). Filter by Category, Tags, or Security Grade.
 - Or browse `MASTER-SKILLS-INDEX.md`, then open a category index to see what is in that area.
 
 ### See what is ready or needs review
@@ -80,12 +80,12 @@ Each category folder (for example `Development/` or `SEO/`) contains an index of
 
 | File / folder | What it is |
 |---|---|
-| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 6,074 owned skills |
+| `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` | Searchable catalog of all 6,084 owned skills |
 | `MASTER-SKILLS-INDEX.md` | Counts by category and library status |
 | Category folders (e.g. `AI-Agents/`, `Development/`, `SEO/`) | Index of owned skills in each category |
 | `DISCOVERY-BATCH-1.csv` | 2,971 candidate skills not yet owned, with grades where checked |
 | `Discovery/By-Category/` | The same candidates split by category |
-| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch (1,900 checked) |
+| `GRADE-CHECK-*.csv` / `.md` | Security grade-check results, batch by batch (2,000 checked) |
 | `PROPOSED-INSTALL-BATCH-*.md` | Proposed install lists with reasons, core vs optional |
 | `READY-TO-INSTALL.md` | Installed and ready-to-use summary |
 | `MANUAL-REVIEW.md` | Review queues |

@@ -148,3 +148,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 20 install complete (2027-01-02)
 - 10 of 10 installed text-only after user approval; disk/catalog 6,064 -> 6,074, zero overwrites, skill-search verified, MIT repo licenses verified (agent-bom Apache-2.0 page vs MIT repo recorded). Candidates grade-checked 1,900/2,971.
+
+## Batch 21 grade-check (2027-01-02)
+- Candidates 1901-2000 (ranks 2908-3015) grade-checked sequentially, zero 429/500s: A 82 / B 13 / C 2 / D 2 / F 1 / UNVERIFIED 0 (73 Grade A 100/100, 27 title-grade-only blank score/date never invented). Proposed install batch = 10 (6 core + 4 optional, all Grade A 100/100, MIT/Apache-2.0 text-only), awaiting user approval. Critical-finding, scraping, browser-automation and wallet/trading/gambling skills do-not-install (17); FSL/rider/no-license and paid/account sets held (29); templated LeoYeAI/German-legal variants manual-inspection (44). Installed/catalog 6,074 = disk 6,074. Candidates grade-checked 2,000/2,971.
+
+## Batch 21 install complete (2027-01-02)
+- 10 of 10 installed text-only after user approval; disk/catalog 6,074 -> 6,084, zero overwrites, skill-search verified, MIT/Apache-2.0 repo licenses verified (phy-* frontmatter Apache-2.0 vs repo MIT recorded; Klotzkette FACHINHALT.md installed as SKILL.md). Candidates grade-checked 2,000/2,971.
