@@ -154,3 +154,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 21 install complete (2027-01-02)
 - 10 of 10 installed text-only after user approval; disk/catalog 6,074 -> 6,084, zero overwrites, skill-search verified, MIT/Apache-2.0 repo licenses verified (phy-* frontmatter Apache-2.0 vs repo MIT recorded; Klotzkette FACHINHALT.md installed as SKILL.md). Candidates grade-checked 2,000/2,971.
+
+## Batch 22 grade-check (2027-01-02)
+- Candidates 2001-2100 (ranks 3016-3121) grade-checked sequentially, zero 429/500s: A 99 / B 1 (all 100 full grade+score+date; 94x 100/100). Proposed install batch = 10 (6 core + 4 optional, all Grade A 100/100, MIT text-only), awaiting user approval. Offensive/scraping/wallet/critical-persistence skills do-not-install (11); AGPL/GPL/rider/no-license and paid/account/repo-internal sets held (21); templated variants manual-inspection (58). Installed/catalog 6,084 = disk 6,084. Candidates grade-checked 2,100/2,971.
+
+## Batch 22 install complete (2027-01-02)
+- 10 of 10 installed text-only after user approval; disk/catalog 6,084 -> 6,094, zero overwrites, skill-search verified, MIT repo licenses verified (babysitter LICENSE.md; nateherkai MIT + brand-assets note; motion-showreel frontmatter YAML quoted locally). Candidates grade-checked 2,100/2,971.

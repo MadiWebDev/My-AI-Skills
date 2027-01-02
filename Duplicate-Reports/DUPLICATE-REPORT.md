@@ -162,3 +162,7 @@ Re-checked the 9 newly installed Batch-3 skills against the 5,894 prior owned na
 ## Batch 21 re-check (2027-01-02)
 
 10 new skills: 0 folder collisions vs 6,074 owned on disk, before/after diff exactly 10 folders (6,074 → 6,084), zero overwrites. Catalog 6,084 rows = disk folders.
+
+## Batch 22 re-check (2027-01-02)
+
+10 new skills: 0 folder collisions vs 6,084 owned on disk, before/after diff exactly 10 folders (6,084 → 6,094), zero overwrites. Catalog 6,094 rows = disk folders.
